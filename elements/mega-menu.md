@@ -37,6 +37,7 @@ See [Mega Menus & Dropdowns](../mega-menus-and-dropdowns.md).
 | --- | --- | --- |
 | **Submenu Reveal (mobile)** buttons | Default | Default: uses DWC Nav > Mobile Menu > Submenu Reveal. Options: Default, Accordion, Slide. |
 | **Breakout** toggle | Off | On mobile, this mega menu opens from the header instead of inside the mobile menu. |
+| **Fill Screen** toggle | Off | While the panel is open on mobile, it reaches the bottom of the screen. With Submenu Reveal: Slide it already does. Shows when **Breakout** is on. |
 
 ### Builder
 

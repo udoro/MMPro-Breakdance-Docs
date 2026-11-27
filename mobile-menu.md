@@ -76,6 +76,7 @@ Turn on **DWC Nav > Content > Offcanvas > Offcanvas Mode** to use the mobile men
 A mega menu shows its content inside the mobile menu. Use Breakdance's breakpoint settings on the content to change its layout on phones, for example one column instead of three.
 
 * **Breakout** (DWC Mega Menu > Content > Mobile Behaviour): the mega menu opens from the header instead of inside the mobile menu.
+* For a breakout panel that covers the screen with no back arrow (like a search or bag panel), set its **Submenu Reveal** buttons to **Accordion** and turn on the **Fill Screen** toggle. With **Slide**, the panel already fills the screen and shows a back arrow.
 * Items moved into the header get a thin border by default. Change it or turn it off in the **Breakout Items** group (DWC Nav > Design). Set its **Border Style** dropdown to **None** for no border.
 * The **Inline Padding** and **Block Padding** fields in DWC Mega Menu > Content > Panel can be set per breakpoint, for example less padding on phones.
 * In Offcanvas Mode, the panel is narrow on a large screen too, but Breakdance's breakpoints follow the screen. So build mega menu content that wraps by itself when there isn't room, for example columns in a row that wraps.
