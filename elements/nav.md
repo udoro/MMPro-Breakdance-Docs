@@ -177,7 +177,6 @@ Most settings for the whole menu are here: the mobile menu, Offcanvas Mode, drop
 | **Inline Padding** size field | Empty |  |
 | **Block Padding** size field | Empty |  |
 | **Radius** size field | Empty |  |
-| **Heading Color** color picker | Empty |  |
 | **Indent** size field | `0.6rem` | How far nested items are indented in the mobile menu (Submenu Reveal: Expand). |
 | **Indent Line** text field | `solid 1px rgb(40 60 150 / 20%)` | The line on the left of an open submenu when Submenu Reveal is Accordion. Written as a border: style, width, color. |
 | **Indent Background** color picker | Empty | The background of an open submenu when Submenu Reveal is Accordion. |
