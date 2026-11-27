@@ -87,7 +87,7 @@ Shows when **Special Sticky/Overlay Styles** is on.
 | **Text Color** color picker | Empty | Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. |
 | **Menu Item Color** color picker | Empty | Top-level menu items. Items inside dropdowns and CTA buttons keep their colors. |
 | **Menu Item Hover Color** color picker | Empty |  |
-| **SVG Color** color picker | Empty | SVG icons in the header rows and top-level menu items, and SVG logos. Icons inside dropdowns keep their colors. |
+| **SVG Color** color picker | Empty | SVG icons in the header rows, top-level menu items and Icon menu items, and SVG logos. Icons inside dropdown panels keep their colors. |
 | **Logo Color** color picker | Empty | Text and SVG logos. Overrides SVG Color for the logo. Image logos keep their colors. |
 | **Toggle Color** color picker | Empty | The mobile menu toggle and its label. |
 
@@ -101,7 +101,7 @@ Shows when **Special Sticky/Overlay Styles** is on.
 | **Text Color** color picker | Empty | Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. |
 | **Menu Item Color** color picker | Empty | Top-level menu items. Items inside dropdowns and CTA buttons keep their colors. |
 | **Menu Item Hover Color** color picker | Empty |  |
-| **SVG Color** color picker | Empty | SVG icons in the header rows and top-level menu items, and SVG logos. Icons inside dropdowns keep their colors. |
+| **SVG Color** color picker | Empty | SVG icons in the header rows, top-level menu items and Icon menu items, and SVG logos. Icons inside dropdown panels keep their colors. |
 | **Logo Color** color picker | Empty | Text and SVG logos. Overrides SVG Color for the logo. Image logos keep their colors. |
 | **Toggle Color** color picker | Empty | The mobile menu toggle and its label. |
 
@@ -115,7 +115,7 @@ Shows when **Special Sticky/Overlay Styles** is on.
 | **Text Color** color picker | Empty | Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. |
 | **Menu Item Color** color picker | Empty | Top-level menu items. Items inside dropdowns and CTA buttons keep their colors. |
 | **Menu Item Hover Color** color picker | Empty |  |
-| **SVG Color** color picker | Empty | SVG icons in the header rows and top-level menu items, and SVG logos. Icons inside dropdowns keep their colors. |
+| **SVG Color** color picker | Empty | SVG icons in the header rows, top-level menu items and Icon menu items, and SVG logos. Icons inside dropdown panels keep their colors. |
 | **Logo Color** color picker | Empty | Text and SVG logos. Overrides SVG Color for the logo. Image logos keep their colors. |
 | **Toggle Color** color picker | Empty | The mobile menu toggle and its label. |
 
@@ -129,7 +129,7 @@ Shows when **Special Sticky/Overlay Styles** is on.
 | **Text Color** color picker | Empty | Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. |
 | **Menu Item Color** color picker | Empty | Top-level menu items. Items inside dropdowns and CTA buttons keep their colors. |
 | **Menu Item Hover Color** color picker | Empty |  |
-| **SVG Color** color picker | Empty | SVG icons in the header rows and top-level menu items, and SVG logos. Icons inside dropdowns keep their colors. |
+| **SVG Color** color picker | Empty | SVG icons in the header rows, top-level menu items and Icon menu items, and SVG logos. Icons inside dropdown panels keep their colors. |
 | **Logo Color** color picker | Empty | Text and SVG logos. Overrides SVG Color for the logo. Image logos keep their colors. |
 | **Toggle Color** color picker | Empty | The mobile menu toggle and its label. |
 
@@ -141,7 +141,7 @@ Shows when **Special Sticky/Overlay Styles** is on.
 | --- | --- | --- |
 | **Header Background** color picker | Empty | The whole header, every row. |
 | **Text Color** color picker | Empty | Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. |
-| **SVG Color** color picker | Empty | SVG icons in the header rows and top-level menu items, and SVG logos. Icons inside dropdowns keep their colors. |
+| **SVG Color** color picker | Empty | SVG icons in the header rows, top-level menu items and Icon menu items, and SVG logos. Icons inside dropdown panels keep their colors. |
 | **Logo Color** color picker | Empty | Text and SVG logos. Overrides SVG Color for the logo. Image logos keep their colors. |
 | **Toggle Color** color picker | Empty | The mobile menu toggle and its label. |
 

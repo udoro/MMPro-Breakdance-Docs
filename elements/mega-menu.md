@@ -28,8 +28,8 @@ See [Mega Menus & Dropdowns](../mega-menus-and-dropdowns.md).
 | **Inner Width** size field | `100%` | Maximum width of the content inside the panel. |
 | **Content Alignment** buttons | Header Center | Header Center: the panel is centred on the header. Left, Center, Right: lines the panel up with its menu item. Options: Header Center, Left, Center, Right. |
 | **Background** color picker | Empty |  |
-| **Inline Padding** size field | Empty | Space inside the panel, left and right of your content. |
-| **Block Padding** size field | Empty | Space inside the panel, above and below your content. |
+| **Inline Padding** size field | Empty | Space inside the panel, left and right of your content. Can be set per breakpoint. |
+| **Block Padding** size field | Empty | Space inside the panel, above and below your content. Can be set per breakpoint. |
 
 ### Mobile Behaviour
 
@@ -86,6 +86,7 @@ Shows when **Appearance** is **Icon**.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
+| **Icon** icon picker | Empty | The icon in the round button, for example a search or bag icon. Empty = the Custom Arrow Icon (Design > Arrow), else a down arrow. |
 | **Background** color picker | Empty |  |
 | **Hover Background** color picker | Empty |  |
 | **Icon Color** color picker | Empty |  |

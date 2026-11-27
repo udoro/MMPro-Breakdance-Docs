@@ -27,8 +27,8 @@ See [Mega Menus & Dropdowns](../mega-menus-and-dropdowns.md).
 | **Width** size field | `200px` |  |
 | **Content Alignment** buttons | Left | Lines the panel up with the left edge, centre or right edge of its menu item. Options: Left, Center, Right. |
 | **Background** color picker | Empty |  |
-| **Inline Padding** size field | Empty |  |
-| **Block Padding** size field | Empty |  |
+| **Inline Padding** size field | Empty | Can be set per breakpoint. |
+| **Block Padding** size field | Empty | Can be set per breakpoint. |
 
 ### Behaviour
 
@@ -86,6 +86,7 @@ Shows when **Appearance** is **Icon**.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
+| **Icon** icon picker | Empty | The icon in the round button, for example a search or bag icon. Empty = the Custom Arrow Icon (Design > Arrow), else a down arrow. |
 | **Background** color picker | Empty |  |
 | **Hover Background** color picker | Empty |  |
 | **Icon Color** color picker | Empty |  |

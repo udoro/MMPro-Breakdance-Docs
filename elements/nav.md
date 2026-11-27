@@ -16,6 +16,8 @@ Most settings for the whole menu are here: the mobile menu, Offcanvas Mode, drop
 | **Slide In Direction** dropdown | Right | Options: Right, Left, Top, Bottom, Right Top, Right Bottom, Expand Down (from Header). |
 | **Submenu Reveal** buttons | Slide | Slide: a submenu slides in as a new panel. Accordion: it opens below its item. Tabbed Navs in mega menus follow this too. Options: Slide, Accordion. |
 | **Fade Items On Slide** toggle | Off | The items fade out as a submenu slides in. Shows when **Submenu Reveal** is not **Accordion**. |
+| **Fade Header Items While Open** toggle | Off | While the mobile menu is open, the logo and the items moved into the header (Relocation or Breakout) fade out. The toggle stays. |
+| **Fade In Items** toggle | Off | The menu items fade in one after another as the mobile menu opens. |
 | **Fullscreen Mobile Menu** toggle | Off | The mobile menu covers the whole screen, above the header. |
 | **Transparent Mobile Top** toggle | On | The top bar of the mobile menu (close button) has no background. Shows when **Fullscreen Mobile Menu** is off. |
 | **Mobile Logo** media field | Empty | Shown at the top of the fullscreen mobile menu. Empty = a copy of the DWC Logo. |
@@ -285,6 +287,7 @@ Shows when **Last Item Is Button** is not **None**.
 | **Hover Color** color picker | Empty |  |
 | **Background** color picker | Empty |  |
 | **Font Size** size field | `1.125rem` |  |
+| **Font Weight** text field | `desktop weight` | Takes 400 to 900. |
 | **Border Width** size field | `1px` |  |
 | **Border Style** dropdown | Empty | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
 | **Border Color** color picker | `rgba(0, 0, 0, 0.1)` |  |
@@ -301,6 +304,18 @@ Shows when **Last Item Is Button** is not **None**.
 | **Max Width** size field | `100%` | The widest a CTA button gets in the mobile menu. |
 | **Gap Offset** size field | `0` | Space between 2 or 3 CTA buttons in the mobile menu. |
 | **Breakout Gap** size field | `1.25rem` | Space between a CTA moved into the header (Relocation: Move to header) and the mobile toggle. |
+
+### Breakout Items
+
+> Menu items moved into the header on mobile: DWC Menu Item > Relocation: Move to header, and DWC Mega Menu > Breakout. CTA buttons keep their own style.
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Border Width** size field | `1px` |  |
+| **Border Style** dropdown | Empty | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
+| **Border Color** color picker | `Primary color at 50%` |  |
+| **Inline Padding** size field | `0.5em` |  |
+| **Block Padding** size field | `0.25em` | Icon items (Appearance: Icon) use Mobile Menu Items > Block Padding instead. |
 
 ### Back Button
 
