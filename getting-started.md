@@ -30,9 +30,11 @@ You'll find your key in your Gumroad receipt email and on your download page. Un
 ### 3. Add the header
 
 1. Go to **Breakdance > Headers** and click **Add Header**.
-2. Choose where the header shows. **Everywhere** puts it on every page. The **Applies To** column of the Headers list shows what you picked.
-3. Open the header in the Breakdance builder.
-4. Click **Add**, open the **Mega Menu Pro** group and add a **DWC Header**.
+2. Under the new header in the list, click **Settings**.
+3. Give it a **Title**, for example `My Header`.
+4. Set **Location** to **Everywhere / Everywhere** to show it on every page, or pick only the pages it should show on. Click **Save**.
+5. Under the header in the list, click **Edit in Breakdance**.
+6. Click **Add**, open the **Mega Menu Pro** group and add a **DWC Header**.
 
 Add the DWC Header at the top level of the template, not inside a Section. It comes ready to use:
 
@@ -50,7 +52,7 @@ DWC Header
     └── DWC Mobile Toggle
 ```
 
-5. Save, then open your site. On desktop the menu sits in a row with your logo. On a phone it turns into a menu button that opens the mobile menu.
+7. Save, then open your site. On desktop the menu sits in a row with your logo. On a phone it turns into a menu button that opens the mobile menu.
 
 ***
 
