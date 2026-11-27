@@ -9,6 +9,7 @@
 * [Tabbed Navigation](tabbed-navigation.md)
 * [Sticky & Overlay Header](sticky-and-overlay.md)
 * [Open in Menu](open-in-menu.md)
+* [AI Connector](ai-connector/README.md)
 * [Troubleshooting](troubleshooting.md)
 * [Changelog](changelog.md)
 
