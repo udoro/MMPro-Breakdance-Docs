@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Mega Menu Pro + Header Builder for Breakdance
+  structure:
+    - type: space
+      key: space-docs
+      title: Docs
+      path: docs
+      default: true
+      content:
+        directory: ./

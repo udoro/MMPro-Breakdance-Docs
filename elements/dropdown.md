@@ -1,0 +1,96 @@
+# DWC Dropdown
+
+A menu item that opens a list of links. It goes inside a **DWC Nav**, or inside another **DWC Dropdown** for a second level. Add **DWC Menu Items** and **DWC Dropdowns** inside it.
+
+See [Mega Menus & Dropdowns](../mega-menus-and-dropdowns.md).
+
+<!-- settings:start -->
+## Content tab
+
+### General
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Text** text field | `Dropdown` | The menu item text. |
+| **Menu ID** text field | Empty | A fixed name for Open in Menu links (#menu=features). Empty = the Text. Example: `features`. |
+| **Link Parent Item** toggle | Off | The text becomes a link to its own page. The arrow opens the dropdown. |
+| **URL** link field | Empty | Shows when **Link Parent Item** is on. |
+| **Open On** buttons | Hover or Click | Options: Hover or Click, Hover, Click. |
+| **Visibility** buttons | Always | Options: Always, Mobile only, Desktop only. |
+
+### Panel
+
+> Empty settings use the DWC Nav setting.
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Width** size field | `200px` |  |
+| **Content Alignment** buttons | Left | Lines the panel up with the left edge, centre or right edge of its menu item. Options: Left, Center, Right. |
+| **Background** color picker | Empty |  |
+| **Inline Padding** size field | Empty |  |
+| **Block Padding** size field | Empty |  |
+
+### Behaviour
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Equal Heights** toggle | Off | All nested dropdowns inside this one get the same height. |
+| **Exclude From Equal Height** toggle | Off | This dropdown keeps its own height when its parent uses Equal Heights. |
+| **Parent Relative** toggle | Off | This dropdown opens next to its item instead of lining up with the whole menu. |
+
+### Mobile Behaviour
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Submenu Reveal (mobile)** buttons | Default | Default: uses DWC Nav > Mobile Menu > Submenu Reveal. Options: Default, Accordion, Slide. |
+
+### Builder
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Keep Open** toggle | Off | Keeps this panel open in the builder while you style the DWC Nav or other elements. Selecting the panel or anything in it already opens it. Builder only: no effect on the live site. |
+
+## Design tab
+
+### Arrow
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **No Arrow** toggle | Off |  |
+| **Custom Arrow Icon** icon picker | Empty | Replaces the down arrow. Shows when **No Arrow** is off. |
+
+### Appearance
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Appearance** buttons | Text | Button: a pill with the text. Icon: a round icon, for example a search or cart icon. Both sit at the end of the menu. Options: Text, Button, Icon. |
+
+#### Button
+
+Shows when **Appearance** is **Button**.
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Background** color picker | Empty |  |
+| **Text Color** color picker | Empty |  |
+| **Hover Background** color picker | Empty |  |
+| **Hover Text Color** color picker | Empty |  |
+| **Radius** size field | `50vw` |  |
+| **Inline Padding** size field | `1.5rem` |  |
+| **Block Padding** size field | `1rem` |  |
+| **Width On Mobile** size field | `200px` | The button width in the mobile menu. |
+
+#### Icon
+
+Shows when **Appearance** is **Icon**.
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Background** color picker | Empty |  |
+| **Hover Background** color picker | Empty |  |
+| **Icon Color** color picker | Empty |  |
+| **Icon Hover Color** color picker | Empty |  |
+| **Icon Size** size field | `0.875rem` |  |
+| **Button Diameter** size field | `2.8125rem` | The width and height of the round button. |
+| **Radius** size field | `50vw` |  |
+<!-- settings:end -->
