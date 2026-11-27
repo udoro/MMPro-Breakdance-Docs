@@ -8,7 +8,7 @@ icon: book-open
 
 Every option is a setting in the Breakdance panel. You don't need attributes, code blocks or custom CSS.
 
-This documentation covers version **0.5.0**.
+This documentation covers version **0.5.1**.
 
 ***
 
