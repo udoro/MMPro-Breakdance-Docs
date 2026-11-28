@@ -208,7 +208,7 @@ Shows when **Stripe Style** is on or **Adaptive Height** is on.
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Background** color picker | `var(--dropdown-content-bg)` (Dropdowns > Background) |  |
-| **Border Width** size field | `var(--dropdown-content-border-size) solid var(--dropdown-content-border-color)` |  |
+| **Border Width** size field | `var(--dropdown-content-border-size)` (Dropdowns > Border Size) |  |
 | **Border Style** dropdown | Solid | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
 | **Border Color** color picker | Same as Dropdowns > Border Color |  |
 | **Shadow** shadow | `0 0 30px rgb(39 50 59 / 10%)` |  |

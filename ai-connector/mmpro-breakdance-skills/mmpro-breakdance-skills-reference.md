@@ -248,7 +248,7 @@ Goes: inside DWCMenuRow (any depth).
 | `design.backdrop.blur` | `{number, unit, style}` | CSS: 0px | Blur. Only when design.backdrop.hide is not set. |
 | `design.backdrop.color` | string (color) | CSS: rgba(0 0 0 / 30%) | Color. Only when design.backdrop.hide is not set. |
 | `design.animation.bg` | string (color) | CSS: var(--dropdown-content-bg) (Dropdowns > Background) | Background. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
-| `design.animation.border_width` | `{number, unit, style}` | CSS: var(--dropdown-content-border-size) solid var(--dropdown-content-border-color) | Border Width. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
+| `design.animation.border_width` | `{number, unit, style}` | CSS: var(--dropdown-content-border-size) (Dropdowns > Border Size) | Border Width. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
 | `design.animation.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None | CSS: solid | Border Style. Empty: solid. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
 | `design.animation.border_color` | string (color) |  | Border Color. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
 | `design.animation.shadow` | `{shadows: [...], style}` | CSS: 0 0 30px rgb(39 50 59 / 10%) | Shadow. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
