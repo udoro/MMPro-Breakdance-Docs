@@ -146,8 +146,6 @@ Most settings for the whole menu are here: the mobile menu, Offcanvas Mode, drop
 | **Offset Gap** size field | `0px` | Space between the header and the dropdowns. |
 | **Caret** toggle | Off | A small pointer above the open dropdown. It is as tall as the Offset Gap plus the border size, so set an Offset Gap to see it. |
 | **Background** color picker | Empty |  |
-| **Inline Padding** size field | Empty |  |
-| **Block Padding** size field | Empty |  |
 | **Shadow** shadow | None |  |
 | **Radius** size field | `0rem` |  |
 | **Border Size** size field | `1px` |  |
@@ -161,6 +159,8 @@ Most settings for the whole menu are here: the mobile menu, Offcanvas Mode, drop
 | --- | --- | --- |
 | **Nested Dropdown Width** size field | `200px` | Width of the dropdown lists. Each DWC Dropdown can override it (Design > Panel). |
 | **Nested Offset Gap** size field | `0px` | Space between a dropdown and the nested dropdown that opens beside it. |
+| **Inline Padding** size field | Empty | Space inside the panel, left and right. |
+| **Block Padding** size field | Empty | Space inside the panel, top and bottom. |
 | **Blend Open Dropdowns** toggle | On | Where open dropdowns touch, their corners are square, so they read as one panel. |
 | **Active Overlay** toggle | On | Dims the parent dropdown while a nested dropdown is open. |
 | **Active Overlay Color** color picker | Empty | Shows when **Active Overlay** is on. |
@@ -275,8 +275,8 @@ Shows when **Last Item Is Button** is not **None**.
 | **Top Bar Background** color picker | Empty | Used when Fullscreen is on or Transparent Mobile Top is off. |
 | **Speed** number field | `1.2` | Opening and closing speed of the mobile menu. |
 | **Easing** text field | `ease` | Example: `cubic-bezier(0.3, 0.68, 0.1, 1)`. |
-| **Submenu Slide-out Distance** size field | `100%` | How far the menu moves aside when a submenu slides in. Below 100%, set the opacity to 0 to hide it. |
-| **Submenu Slide-out Opacity** number field | `1` | Opacity of the menu behind a submenu while it slides in. |
+| **Submenu Slide-out Distance** size field | `100%` | How far to the side a closed submenu waits. It slides in from there when it opens, and back when it closes. Below 100%, set Submenu Slide-out Opacity to 0 so it stays hidden. |
+| **Submenu Slide-out Opacity** number field | `1` | Opacity of a submenu at that position. It fades from this as it slides in, and back to it as it closes. |
 | **Mobile Logo Size** size field | `60px` |  |
 
 ### Mobile Menu Items

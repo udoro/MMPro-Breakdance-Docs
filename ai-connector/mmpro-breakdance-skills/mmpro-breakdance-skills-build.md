@@ -21,12 +21,16 @@ One call. Replace `H` with the DWC Header's ID (the first returned ID) and count
 ```json
 [
   {"op": "insert", "payload": {"element_type": "DWCMegaMenuPro\\DWCHeader"}},
-  {"op": "insert", "payload": {"element_type": "DWCMegaMenuPro\\DWCMenuRow", "parent_id": H}},
+  {"op": "insert", "payload": {"element_type": "DWCMegaMenuPro\\DWCMenuRow", "parent_id": H,
+    "properties": {"design": {"layout_v2": {"layout": "horizontal",
+      "h_align": {"breakpoint_base": "space-between"}, "h_vertical_align": {"breakpoint_base": "center"}}}}}},
   {"op": "insert", "payload": {"element_type": "DWCMegaMenuPro\\DWCLogo", "parent_id": H+1}},
   {"op": "insert", "payload": {"element_type": "DWCMegaMenuPro\\DWCNav", "parent_id": H+1}},
   {"op": "insert", "payload": {"element_type": "DWCMegaMenuPro\\DWCMobileToggle", "parent_id": H+1}}
 ]
 ```
+
+The DWC Menu Row has no default layout: without `layout_v2` its logo, nav and toggle stack or wrap.
 
 When `H` is unknown, insert the DWC Header alone first, then the rest with its returned ID.
 
@@ -78,6 +82,23 @@ On mobile, keep it in the header next to the menu button:
 - A full-screen panel with no back arrow: `content.mobile_behaviour.submenu_reveal` `"expand"` and `content.mobile_behaviour.fill_screen` true.
 - Style the items in the header with DWC Nav `design.breakout.*`. `design.breakout.border_style` `"none"` removes the default border.
 - DWC Nav `content.mobile.fade_header_items` true fades the logo and these items out while the mobile menu is open. `content.mobile.fade_in_items` true fades the menu items in as it opens.
+
+## Search field
+
+`<div bd-woo="search"></div>` becomes an `EssentialElements\SearchFormV2`. For a header search, update it with:
+
+```json
+{"content": {"content": {"limit_to_post_type": null, "placeholder": "Search"}},
+ "design": {"input": {
+   "borders": {"border": {"breakpoint_base": {
+     "top": {"style": "none", "width": {"number": 0, "unit": "px", "style": "0px"}},
+     "right": {"style": "none", "width": {"number": 0, "unit": "px", "style": "0px"}},
+     "bottom": {"style": "none", "width": {"number": 0, "unit": "px", "style": "0px"}},
+     "left": {"style": "none", "width": {"number": 0, "unit": "px", "style": "0px"}}}}},
+   "padding": {"padding": {"breakpoint_base": {"left": {"number": 34, "unit": "px", "style": "34px"}}}}}}}
+```
+
+`limit_to_post_type` null searches every post type. The left padding keeps the text clear of the icon: use the icon size plus about 14px.
 
 ## Tabbed Navigation in a mega menu
 

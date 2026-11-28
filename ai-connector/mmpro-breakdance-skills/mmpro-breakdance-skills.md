@@ -25,7 +25,8 @@ Files:
 - Leave a property out to keep its default. Do not write defaults.
 - Space the top-level menu items with DWC Nav `design.items.inline_padding`, and keep `design.items.gap` at 0, so the items' hover areas touch. A gap leaves dead space between items: Adaptive Height and Stripe Style then close and reopen as the pointer crosses it. Use a gap only when the items need visible separation, for example items with their own background color.
 - Give a DWC element a CSS class with `meta.classes`: a list of class ids from `get-css-selectors`. Create the class first with `insert-stylesheet`, then `{"op": "update", "payload": {"element_id": ID, "properties": {"meta": {"classes": ["<class id>"]}}}}`.
-- A search field goes in the HTML as `<div bd-woo="search"></div>` (the Breakdance instructions forbid a hand-built `<input>`). Its settings are in `get-ecommerce-instructions`.
+- A search field goes in the HTML as `<div bd-woo="search"></div>` (the Breakdance instructions forbid a hand-built `<input>`). Set it up with "Search field" in the build file.
+- DWC elements have no font-family or letter-spacing setting. To set the header font, create a class with `insert-stylesheet` (font-family, letter-spacing) and add it to the DWC Header's `meta.classes`. The text in the header inherits it.
 - A header has one DWC Header and one DWC Menu Row. Extra rows are DWC Header Rows.
 - Never edit a header the user did not name. When a site has more than one header, ask which one.
 
@@ -54,9 +55,13 @@ Files:
 - Mega menu panel padding (`content.panel.inline_padding`) sits inside the inner width (DWC Nav `design.mega.inner_width`, or the Mega Menu's `content.panel.inner_width`). For 980px of content with 48px padding, set the inner width to 1076px.
 - `design.layout_v2.h_vertical_at` takes a breakpoint id, for example `"breakpoint_phone_landscape"`. The columns stack at that breakpoint and below.
 - Sticky/Overlay States `svg` colors also color Icon menu items (`design.appearance.appearance` `"icon"`), on desktop and when moved into the header on mobile.
+- DWC Header `design.header.blur` blurs the page behind the header at all times, so it shows only through a translucent background. For a blur that appears after scrolling, use an opaque `design.header.bg` and a translucent `design.sticky.bg`.
+- No "Back" text in mobile submenus: DWC Nav `content.back_button.hide_back_text` true and `content.advanced.tooltips` false. The swipe tip also says "back to".
 
 ## Verify
 
 1. `get-post-tree`: check element types, parents and order.
 2. `preview-post`: the result is about 70 KB because DWC Nav prints its CSS inline. Search it (menu texts, links, `data-` attributes) instead of reading it whole.
+   - `get-post-tree` and `get-instructions` are large too (about 65 to 75 KB for a full header). Search the output for what you need instead of reading it whole.
+   - In a browser, the header background and blur sit on the DWC Menu Row, not on `#dwc-header`. At a phone width the blur is on the Menu Row's `::before`.
 3. `preview-post` shows the HTML only. It cannot show hover, open panels, Adaptive Height, the mobile menu, breakout items or sticky behaviour. If you have a browser tool, open the live page at a desktop and a phone width and check them there. Otherwise tell the user exactly what to check. Never claim they work from the tree or the HTML.

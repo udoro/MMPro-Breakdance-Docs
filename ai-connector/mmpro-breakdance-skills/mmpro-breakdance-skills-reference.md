@@ -215,8 +215,6 @@ Goes: inside DWCMenuRow (any depth).
 | `design.dropdowns.offset_gap` | `{number, unit, style}` | CSS: 0px | Offset Gap. Space between the header and the dropdowns. |
 | `design.dropdowns.caret` | boolean | `false` | Caret. A small pointer above the open dropdown. It is as tall as the Offset Gap plus the border size, so set an Offset Gap to see it. |
 | `design.dropdowns.bg` | string (color) |  | Background |
-| `design.dropdowns.inline_padding` | `{number, unit, style}` |  | Inline Padding |
-| `design.dropdowns.block_padding` | `{number, unit, style}` |  | Block Padding |
 | `design.dropdowns.shadow` | `{shadows: [...], style}` |  | Shadow |
 | `design.dropdowns.radius` | `{number, unit, style}` | CSS: 0rem | Radius |
 | `design.dropdowns.border_size` | `{number, unit, style}` | CSS: 1px | Border Size |
@@ -225,6 +223,8 @@ Goes: inside DWCMenuRow (any depth).
 | `design.dropdowns.preview_buffer` | boolean | `false` | Preview Buffer Zone. Shows the buffer areas. Builder only: no effect on the live site. |
 | `design.nested.width` | `{number, unit, style}` | CSS: 200px | Nested Dropdown Width. Width of the dropdown lists. Each DWC Dropdown can override it (Design > Panel). |
 | `design.nested.offset_gap` | `{number, unit, style}` | CSS: 0px | Nested Offset Gap. Space between a dropdown and the nested dropdown that opens beside it. |
+| `design.nested.inline_padding` | `{number, unit, style}` |  | Inline Padding. Space inside the panel, left and right. |
+| `design.nested.block_padding` | `{number, unit, style}` |  | Block Padding. Space inside the panel, top and bottom. |
 | `design.nested.blend` | boolean | `true` | Blend Open Dropdowns. Where open dropdowns touch, their corners are square, so they read as one panel. |
 | `design.nested.active_overlay` | boolean | `true` | Active Overlay. Dims the parent dropdown while a nested dropdown is open. |
 | `design.nested.overlay_color` | string (color) |  | Active Overlay Color. Only when design.nested.active_overlay is set. |
@@ -289,8 +289,8 @@ Goes: inside DWCMenuRow (any depth).
 | `design.mobile_menu.top_bg` | string (color) |  | Top Bar Background. Used when Fullscreen is on or Transparent Mobile Top is off. |
 | `design.mobile_menu.speed` | number | `1.2` | Speed. Opening and closing speed of the mobile menu. |
 | `design.mobile_menu.easing` | string | CSS: ease | Easing |
-| `design.mobile_menu.slide_distance` | `{number, unit, style}` | CSS: 100% | Submenu Slide-out Distance. How far the menu moves aside when a submenu slides in. Below 100%, set the opacity to 0 to hide it. |
-| `design.mobile_menu.slide_opacity` | number | `1` | Submenu Slide-out Opacity. Opacity of the menu behind a submenu while it slides in. |
+| `design.mobile_menu.slide_distance` | `{number, unit, style}` | CSS: 100% | Submenu Slide-out Distance. How far to the side a closed submenu waits. It slides in from there when it opens, and back when it closes. Below 100%, set Submenu Slide-out Opacity to 0 so it stays hidden. |
+| `design.mobile_menu.slide_opacity` | number | `1` | Submenu Slide-out Opacity. Opacity of a submenu at that position. It fades from this as it slides in, and back to it as it closes. |
 | `design.mobile_menu.logo_size` | `{number, unit, style}` | CSS: 60px | Mobile Logo Size |
 | `design.mobile_items.color` | string (color) |  | Color |
 | `design.mobile_items.hover_color` | string (color) |  | Hover Color |
