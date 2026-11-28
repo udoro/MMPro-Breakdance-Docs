@@ -41,8 +41,8 @@ See [Mobile Menu](../mobile-menu.md#the-menu-button).
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Size** size field | `2.1875rem` |  |
-| **Color** color picker | Empty |  |
-| **Hover Color** color picker | Empty |  |
+| **Color** color picker | `var(--black, #000)` |  |
+| **Hover Color** color picker | `var(--primary, crimson)` |  |
 
 ### Pill
 
@@ -50,13 +50,13 @@ See [Mobile Menu](../mobile-menu.md#the-menu-button).
 | --- | --- | --- |
 | **Pill Shape** toggle | Off | Puts the icon on a pill or circle background. |
 | **Border Width** size field | `1px` | Shows when **Pill Shape** is on. |
-| **Border Style** dropdown | Empty | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. Shows when **Pill Shape** is on. |
+| **Border Style** dropdown | Solid | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. Shows when **Pill Shape** is on. |
 | **Border Color** color picker | `rgb(0 0 0 / 21%)` | Shows when **Pill Shape** is on. |
-| **Background** color picker | Empty | Shows when **Pill Shape** is on. |
+| **Background** color picker | `rgb(236 236 236)` | Shows when **Pill Shape** is on. |
 | **Inline Padding** size field | `0.75rem` | Left and right. Shows when **Pill Shape** is on. |
 | **Block Padding** size field | `0.6rem` | Top and bottom. Shows when **Pill Shape** is on. |
 | **Radius** size field | `50vw` | Shows when **Pill Shape** is on. |
-| **Aspect Ratio** text field | `1` (square). `2` is wide | Shows when **Pill Shape** is on. |
+| **Aspect Ratio** text field | `initial` | Shows when **Pill Shape** is on. |
 | **Icon Size** size field | `16px` | Size of the icon inside the pill. Shows when **Pill Shape** is on. |
 
 ### Label
@@ -66,6 +66,6 @@ Shows when **Label > Enable** is on.
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Font Size** size field | `1rem` |  |
-| **Color** color picker | Empty |  |
+| **Color** color picker | `#000` |  |
 | **Gap** size field | `0.5rem` | Space between the icon and the label. |
 <!-- settings:end -->

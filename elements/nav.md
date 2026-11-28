@@ -101,28 +101,28 @@ Most settings for the whole menu are here: the mobile menu, Offcanvas Mode, drop
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Primary Color** color picker | Empty | The accent color: hover color, active underline, CTA hover and more. |
+| **Primary Color** color picker | `var(--primary, crimson)` | The accent color: hover color, active underline, CTA hover and more. |
 
 ### Menu Items
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Color** color picker | Empty |  |
-| **Hover Color** color picker | Empty |  |
-| **Active Color** color picker | Empty | The item of the page being viewed. |
-| **Background** color picker | Empty |  |
-| **Hover Background** color picker | Empty |  |
-| **Active Background** color picker | Empty | The background of the current page's menu item. |
+| **Color** color picker | `var(--black, #000)` |  |
+| **Hover Color** color picker | `var(--primary-clr)` (Colors > Primary Color) |  |
+| **Active Color** color picker | `var(--menu-item-hover-clr)` (Menu Items > Hover Color) | The item of the page being viewed. |
+| **Background** color picker | `initial` |  |
+| **Hover Background** color picker | `hsl(from var(--primary-clr, crimson) h s l / 0.05)` |  |
+| **Active Background** color picker | `initial` | The background of the current page's menu item. |
 | **Font Size** size field | `0.75rem` |  |
 | **Font Weight** text field | `500` | Takes 400 to 900. |
-| **Inline Padding** size field | Grows with the screen width |  |
+| **Inline Padding** size field | `clamp(0.75rem, 0.61rem + 0.56vw, 1.1rem)` |  |
 | **Block Padding** size field | `1rem` |  |
-| **Border Width** size field | `1px` |  |
-| **Border Style** dropdown | Empty | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
+| **Border Width** size field | `none` |  |
+| **Border Style** dropdown | Solid | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
 | **Border Color** color picker | `#ddd` |  |
 | **Radius** size field | `50vw` |  |
 | **Gap Between Items** size field | `0rem` | Space between the top-level menu items. |
-| **Active Underline Color** color picker | Empty | The color of the current page's underline. Set Active Underline Height above 0 to show it. |
+| **Active Underline Color** color picker | `var(--primary-clr)` (Colors > Primary Color) | The color of the current page's underline. Set Active Underline Height above 0 to show it. |
 | **Active Underline Height** size field | `0px` | An underline under the current page's item. Above 0 shows it. |
 | **Hover Effect** buttons | None | None: only the colours change. Text Roll: the text rolls up on hover (desktop). Options: None, Text Roll. |
 | **Text Roll Padding** size field | `1rem` | Shows when **Hover Effect** is **Text Roll**. |
@@ -133,8 +133,8 @@ Most settings for the whole menu are here: the mobile menu, Offcanvas Mode, drop
 | --- | --- | --- |
 | **Arrow Visibility** dropdown | Show | The arrows next to dropdown items. Options: Show, Hide, Hide on Mobile, Hide on Desktop. |
 | **Size** size field | `1.2em` |  |
-| **Color** color picker | Empty |  |
-| **Hover Color** color picker | Empty |  |
+| **Color** color picker | `var(--menu-item-clr)` (Menu Items > Color) |  |
+| **Hover Color** color picker | `var(--menu-item-hover-clr)` (Menu Items > Hover Color) |  |
 | **Gap** size field | `0.625rem` | Space between the text and its arrow. |
 
 ### Dropdowns
@@ -145,11 +145,11 @@ Most settings for the whole menu are here: the mobile menu, Offcanvas Mode, drop
 | --- | --- | --- |
 | **Offset Gap** size field | `0px` | Space between the header and the dropdowns. |
 | **Caret** toggle | Off | A small pointer above the open dropdown. It is as tall as the Offset Gap plus the border size, so set an Offset Gap to see it. |
-| **Background** color picker | Empty |  |
-| **Shadow** shadow | None |  |
+| **Background** color picker | `var(--white, #fff)` |  |
+| **Shadow** shadow | `0px 5px 50px -10px rgb(0 0 0 / 20%)` |  |
 | **Radius** size field | `0rem` |  |
 | **Border Size** size field | `1px` |  |
-| **Border Color** color picker | Empty |  |
+| **Border Color** color picker | `transparent` |  |
 | **Hover Buffer Height** size field | `inherit` | An invisible area under the menu items that keeps a dropdown open while the mouse moves down to it. |
 | **Preview Buffer Zone** toggle | Off | Shows the buffer areas. Builder only: no effect on the live site. |
 
@@ -159,11 +159,11 @@ Most settings for the whole menu are here: the mobile menu, Offcanvas Mode, drop
 | --- | --- | --- |
 | **Nested Dropdown Width** size field | `200px` | Width of the dropdown lists. Each DWC Dropdown can override it (Design > Panel). |
 | **Nested Offset Gap** size field | `0px` | Space between a dropdown and the nested dropdown that opens beside it. |
-| **Inline Padding** size field | Empty | Space inside the panel, left and right. |
-| **Block Padding** size field | Empty | Space inside the panel, top and bottom. |
+| **Inline Padding** size field | `min(calc(var(--dropdown-item-radius) / 3), 0.5em)` | Space inside the panel, left and right. |
+| **Block Padding** size field | `var(--dropdown-content-inline-padding)` (Nested Dropdowns > Inline Padding) | Space inside the panel, top and bottom. |
 | **Blend Open Dropdowns** toggle | On | Where open dropdowns touch, their corners are square, so they read as one panel. |
 | **Active Overlay** toggle | On | Dims the parent dropdown while a nested dropdown is open. |
-| **Active Overlay Color** color picker | Empty | Shows when **Active Overlay** is on. |
+| **Active Overlay Color** color picker | `rgb(30 50 100 / 10%)` | Shows when **Active Overlay** is on. |
 | **Inactive Blur** size field | `0px` | Blurs the parent dropdown while a nested dropdown is open. Shows when **Active Overlay** is on. |
 | **Nested Buffer Width** size field | `50px` | An invisible area beside nested dropdowns that keeps them open while the mouse moves across. |
 
@@ -171,17 +171,17 @@ Most settings for the whole menu are here: the mobile menu, Offcanvas Mode, drop
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Color** color picker | Empty |  |
-| **Hover Color** color picker | Empty |  |
-| **Background** color picker | Empty |  |
-| **Hover Background** color picker | Empty |  |
-| **Font Size** size field | Empty |  |
-| **Inline Padding** size field | Empty |  |
-| **Block Padding** size field | Empty |  |
-| **Radius** size field | Empty |  |
+| **Color** color picker | `var(--black, #000)` |  |
+| **Hover Color** color picker | `var(--menu-item-hover-clr)` (Menu Items > Hover Color) |  |
+| **Background** color picker | `initial` |  |
+| **Hover Background** color picker | `hsl(from var(--primary-clr) h s l / 5%)` |  |
+| **Font Size** size field | `var(--menu-item-font-size)` (Menu Items > Font Size) |  |
+| **Inline Padding** size field | `var(--menu-item-inline-padding)` (Menu Items > Inline Padding) |  |
+| **Block Padding** size field | `var(--menu-item-block-padding)` (Menu Items > Block Padding) |  |
+| **Radius** size field | `var(--dropdown-content-border-radius)` (Dropdowns > Radius) |  |
 | **Indent** size field | `0.6rem` | How far nested items are indented in the mobile menu (Submenu Reveal: Expand). |
 | **Indent Line** text field | `solid 1px rgb(40 60 150 / 20%)` | The line on the left of an open submenu when Submenu Reveal is Accordion. Written as a border: style, width, color. |
-| **Indent Background** color picker | Empty | The background of an open submenu when Submenu Reveal is Accordion. |
+| **Indent Background** color picker | `rgb(40 60 150 / 5%)` | The background of an open submenu when Submenu Reveal is Accordion. |
 
 ### Mega Menus
 
@@ -197,7 +197,7 @@ Most settings for the whole menu are here: the mobile menu, Offcanvas Mode, drop
 | **Hide Nav Backdrop** toggle | Off | Removes the shaded layer behind open dropdowns and the mobile menu. |
 | **Backdrop Inside Header** toggle | Off | Puts the backdrop inside the header instead of over the whole page. Shows when **Hide Nav Backdrop** is off. |
 | **Blur** size field | `0px` | Shows when **Hide Nav Backdrop** is off. |
-| **Color** color picker | Empty | Shows when **Hide Nav Backdrop** is off. |
+| **Color** color picker | `rgba(0 0 0 / 30%)` | Shows when **Hide Nav Backdrop** is off. |
 
 ### Dropdown Animation
 
@@ -207,11 +207,11 @@ Shows when **Stripe Style** is on or **Adaptive Height** is on.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Background** color picker | Empty |  |
-| **Border Width** size field | Same as Dropdowns > Border Size |  |
-| **Border Style** dropdown | Empty | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
+| **Background** color picker | `var(--dropdown-content-bg)` (Dropdowns > Background) |  |
+| **Border Width** size field | `var(--dropdown-content-border-size) solid var(--dropdown-content-border-color)` |  |
+| **Border Style** dropdown | Solid | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
 | **Border Color** color picker | Same as Dropdowns > Border Color |  |
-| **Shadow** shadow | None |  |
+| **Shadow** shadow | `0 0 30px rgb(39 50 59 / 10%)` |  |
 | **Stripe Radius** size field | `1rem` | Shows when **Stripe Style** is on. |
 
 ### CTA Buttons
@@ -224,14 +224,14 @@ Shows when **Last Item Is Button** is not **None**.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Text Color** color picker | Empty |  |
-| **Background** color picker | Empty |  |
-| **Hover Text Color** color picker | Empty |  |
-| **Hover Background** color picker | Empty |  |
-| **Inline Padding** size field | Empty |  |
-| **Block Padding** size field | Empty |  |
-| **Border Width** size field | `1px` |  |
-| **Border Style** dropdown | Empty | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
+| **Text Color** color picker | `var(--white, #fff)` |  |
+| **Background** color picker | `var(--black, #000)` |  |
+| **Hover Text Color** color picker | `var(--white, #fff)` |  |
+| **Hover Background** color picker | `var(--primary-clr)` (Colors > Primary Color) |  |
+| **Inline Padding** size field | `var(--cta-inline-padding)` |  |
+| **Block Padding** size field | `var(--cta-block-padding)` |  |
+| **Border Width** size field | `none` |  |
+| **Border Style** dropdown | Solid | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
 | **Border Color** color picker | `#000` |  |
 | **Radius** size field | `50vw` |  |
 
@@ -239,42 +239,42 @@ Shows when **Last Item Is Button** is not **None**.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Text Color** color picker | Empty |  |
-| **Background** color picker | Empty |  |
-| **Hover Text Color** color picker | Empty |  |
-| **Hover Background** color picker | Empty |  |
-| **Inline Padding** size field | Empty |  |
-| **Block Padding** size field | Empty |  |
-| **Border Width** size field | `1px` |  |
-| **Border Style** dropdown | Empty | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
+| **Text Color** color picker | `var(--white, #fff)` |  |
+| **Background** color picker | `var(--black, #000)` |  |
+| **Hover Text Color** color picker | `var(--white, #fff)` |  |
+| **Hover Background** color picker | `var(--primary-clr)` (Colors > Primary Color) |  |
+| **Inline Padding** size field | `var(--cta-inline-padding)` |  |
+| **Block Padding** size field | `var(--cta-block-padding)` |  |
+| **Border Width** size field | `var(--menu-cta-border)` (CTA Button (last) > Border Width) |  |
+| **Border Style** dropdown | Solid | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
 | **Border Color** color picker | `#000` |  |
-| **Radius** size field | `50vw` |  |
+| **Radius** size field | `var(--menu-cta-radius)` (CTA Button (last) > Radius) |  |
 
 #### CTA Button 3
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Text Color** color picker | Empty |  |
-| **Background** color picker | Empty |  |
-| **Hover Text Color** color picker | Empty |  |
-| **Hover Background** color picker | Empty |  |
-| **Inline Padding** size field | Empty |  |
-| **Block Padding** size field | Empty |  |
-| **Border Width** size field | `1px` |  |
-| **Border Style** dropdown | Empty | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
+| **Text Color** color picker | `var(--white, #fff)` |  |
+| **Background** color picker | `var(--black, #000)` |  |
+| **Hover Text Color** color picker | `var(--white, #fff)` |  |
+| **Hover Background** color picker | `var(--primary-clr)` (Colors > Primary Color) |  |
+| **Inline Padding** size field | `var(--cta-inline-padding)` |  |
+| **Block Padding** size field | `var(--cta-block-padding)` |  |
+| **Border Width** size field | `var(--menu-cta-border)` (CTA Button (last) > Border Width) |  |
+| **Border Style** dropdown | Solid | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
 | **Border Color** color picker | `#000` |  |
-| **Radius** size field | `50vw` |  |
+| **Radius** size field | `var(--menu-cta-radius)` (CTA Button (last) > Radius) |  |
 
 ### Mobile Menu
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Width** size field | `450px` |  |
-| **Background** color picker | Empty |  |
-| **Radius** size field | Empty |  |
-| **Top Bar Background** color picker | Empty | Used when Fullscreen is on or Transparent Mobile Top is off. |
+| **Width** size field | `min(450px, 100%)` |  |
+| **Background** color picker | `var(--header-bg)` (DWC Header > Header > Background) |  |
+| **Radius** size field | `var(--overlay-header-radius)` (DWC Header > Overlay > Radius) |  |
+| **Top Bar Background** color picker | `var(--header-bg)` (DWC Header > Header > Background) | Used when Fullscreen is on or Transparent Mobile Top is off. |
 | **Speed** number field | `1.2` | Opening and closing speed of the mobile menu. |
-| **Easing** text field | `ease` | Example: `cubic-bezier(0.3, 0.68, 0.1, 1)`. |
+| **Easing** text field | `cubic-bezier(0.3, 0.68, 0.1, 1)` | Example: `cubic-bezier(0.3, 0.68, 0.1, 1)`. |
 | **Submenu Slide-out Distance** size field | `100%` | How far to the side a closed submenu waits. It slides in from there when it opens, and back when it closes. Below 100%, set Submenu Slide-out Opacity to 0 so it stays hidden. |
 | **Submenu Slide-out Opacity** number field | `1` | Opacity of a submenu at that position. It fades from this as it slides in, and back to it as it closes. |
 | **Mobile Logo Size** size field | `60px` |  |
@@ -283,19 +283,19 @@ Shows when **Last Item Is Button** is not **None**.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Color** color picker | Empty |  |
-| **Hover Color** color picker | Empty |  |
-| **Background** color picker | Empty |  |
+| **Color** color picker | `var(--black, #000)` |  |
+| **Hover Color** color picker | `var(--primary-clr)` (Colors > Primary Color) |  |
+| **Background** color picker | `initial` |  |
 | **Font Size** size field | `1.125rem` |  |
-| **Font Weight** text field | `desktop weight` | Takes 400 to 900. |
+| **Font Weight** text field | `500` | Takes 400 to 900. |
 | **Border Width** size field | `1px` |  |
-| **Border Style** dropdown | Empty | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
+| **Border Style** dropdown | Solid | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
 | **Border Color** color picker | `rgba(0, 0, 0, 0.1)` |  |
 | **Remove Menu Item Borders** toggle | Off | Removes the lines between the mobile menu items. |
-| **Inline Padding** size field | Empty |  |
-| **Block Padding** size field | Empty |  |
-| **Expanded Parent Color** color picker | Empty | The text of an open parent item when Submenu Reveal is Accordion. |
-| **Expanded Parent Background** color picker | Empty | The background of an open parent item when Submenu Reveal is Accordion. |
+| **Inline Padding** size field | `clamp(0.75rem, 0.61rem + 0.56vw, 1.1rem)` |  |
+| **Block Padding** size field | `1rem` |  |
+| **Expanded Parent Color** color picker | `var(--white, #fff)` | The text of an open parent item when Submenu Reveal is Accordion. |
+| **Expanded Parent Background** color picker | `var(--black, #000)` | The background of an open parent item when Submenu Reveal is Accordion. |
 
 ### Mobile CTA
 
@@ -312,8 +312,8 @@ Shows when **Last Item Is Button** is not **None**.
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Border Width** size field | `1px` |  |
-| **Border Style** dropdown | Empty | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
-| **Border Color** color picker | `Primary color at 50%` |  |
+| **Border Style** dropdown | Solid | Empty: solid. Options: Solid, Dashed, Dotted, Double, None. |
+| **Border Color** color picker | `color-mix(in oklch, var(--primary-clr) 50%, transparent)` |  |
 | **Inline Padding** size field | `0.5em` |  |
 | **Block Padding** size field | `0.25em` | Icon items (Appearance: Icon) use Mobile Menu Items > Block Padding instead. |
 
@@ -321,10 +321,10 @@ Shows when **Last Item Is Button** is not **None**.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Color** color picker | Empty |  |
+| **Color** color picker | `var(--black, #000)` |  |
 | **Font Size** size field | `1rem` |  |
 | **Font Weight** text field | `500` | Takes 400 to 900. |
 | **Text Transform** dropdown | Empty | Options: Uppercase, None, Capitalize, Lowercase. |
-| **Background** color picker | Empty |  |
+| **Background** color picker | `var(--mobile-menu-bg)` (Mobile Menu > Background) |  |
 | **Icon Size** size field | `20px` |  |
 <!-- settings:end -->

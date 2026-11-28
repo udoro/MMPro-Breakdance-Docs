@@ -26,9 +26,9 @@ See [Mega Menus & Dropdowns](../mega-menus-and-dropdowns.md).
 | --- | --- | --- |
 | **Width** size field | `200px` |  |
 | **Content Alignment** buttons | Left | Lines the panel up with the left edge, centre or right edge of its menu item. Options: Left, Center, Right. |
-| **Background** color picker | Empty |  |
-| **Inline Padding** size field | Empty | Can be set per breakpoint. |
-| **Block Padding** size field | Empty | Can be set per breakpoint. |
+| **Background** color picker | `var(--white, #fff)` |  |
+| **Inline Padding** size field | `min(calc(var(--dropdown-item-radius) / 3), 0.5em)` | Can be set per breakpoint. |
+| **Block Padding** size field | `var(--dropdown-content-inline-padding)` (Panel > Inline Padding) | Can be set per breakpoint. |
 
 ### Behaviour
 
@@ -71,10 +71,10 @@ Shows when **Appearance** is **Button**.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Background** color picker | Empty |  |
-| **Text Color** color picker | Empty |  |
-| **Hover Background** color picker | Empty |  |
-| **Hover Text Color** color picker | Empty |  |
+| **Background** color picker | `var(--black, #000)` |  |
+| **Text Color** color picker | `var(--white, #fff)` |  |
+| **Hover Background** color picker | `var(--black, #000)` |  |
+| **Hover Text Color** color picker | `var(--white, #fff)` |  |
 | **Radius** size field | `50vw` |  |
 | **Inline Padding** size field | `1.5rem` |  |
 | **Block Padding** size field | `1rem` |  |
@@ -87,10 +87,10 @@ Shows when **Appearance** is **Icon**.
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Icon** icon picker | Empty | The icon in the round button, for example a search or bag icon. Empty = the Custom Arrow Icon (Design > Arrow), else a down arrow. |
-| **Background** color picker | Empty |  |
-| **Hover Background** color picker | Empty |  |
-| **Icon Color** color picker | Empty |  |
-| **Icon Hover Color** color picker | Empty |  |
+| **Background** color picker | `var(--black, #000)` |  |
+| **Hover Background** color picker | `var(--black, #000)` |  |
+| **Icon Color** color picker | `var(--white, #fff)` |  |
+| **Icon Hover Color** color picker | `var(--white, #fff)` |  |
 | **Icon Size** size field | `0.875rem` |  |
 | **Button Diameter** size field | `2.8125rem` | The width and height of the round button. |
 | **Radius** size field | `50vw` |  |

@@ -19,10 +19,10 @@ Choose which rows hide on scroll in **DWC Header > Content > Sticky**.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Background** color picker | Empty |  |
-| **Sticky Background** color picker | Empty | Row background once the page has scrolled (needs Sticky Header). |
-| **Overlay Background** color picker | Empty | Row background before scrolling when Overlay Header is on. |
+| **Background** color picker | `var(--white, #fff)` |  |
+| **Sticky Background** color picker | `var(--header-bg)` (Row > Background) | Row background once the page has scrolled (needs Sticky Header). |
+| **Overlay Background** color picker | `var(--header-bg)` (Row > Background) | Row background before scrolling when Overlay Header is on. |
 | **Container Width** size field | `1366px` | Maximum width of the row content. Can be set per breakpoint. |
-| **Inline Padding** size field | Same as DWC Header > Inline Padding | Can be set per breakpoint. |
+| **Inline Padding** size field | `var(--header-inline-padding)` (DWC Header > Header > Inline Padding) | Can be set per breakpoint. |
 | **Block Padding** size field | `0px` | Can be set per breakpoint. |
 <!-- settings:end -->

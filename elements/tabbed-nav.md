@@ -44,16 +44,16 @@ See [Tabbed Navigation](../tabbed-navigation.md).
 | --- | --- | --- |
 | **Tab List Align** buttons | Top | Where the tabs sit in the tab list. Options: Top, Center, Bottom. |
 | **Fit Content** buttons | Off | The tab list is only as tall as its tabs. All levels: tabbed navs inside tabs too. Options: Off, First level, All levels. |
-| **Tab List Width** size field | `250px` |  |
+| **Tab List Width** size field | `15.625rem` |  |
 | **Content Reveal** buttons | None | How a tab's content appears. Options: None, Fade in, Wipe. |
 
 ### Tab List
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Background** color picker | Empty |  |
+| **Background** color picker | `rgb(0 0 0 / 4%)` |  |
 | **Inline Padding** size field | `0px` |  |
-| **Block Padding** size field | `28px` |  |
+| **Block Padding** size field | `1.75rem` |  |
 
 ### Tabs
 
@@ -61,32 +61,32 @@ See [Tabbed Navigation](../tabbed-navigation.md).
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Color** color picker | Empty |  |
-| **Font Size** size field | `14px` |  |
+| **Color** color picker | `var(--black, #000)` |  |
+| **Font Size** size field | `0.875rem` |  |
 | **Font Weight** text field | `500` | Takes 400 to 900. |
-| **Inline Padding** size field | `12px` |  |
-| **Block Padding** size field | `12px` |  |
+| **Inline Padding** size field | `var(--menu-item-inline-padding, 0.75rem)` (DWC Nav > Menu Items > Inline Padding) |  |
+| **Block Padding** size field | `0.75rem` |  |
 | **Radius** size field | `0px` |  |
-| **Active Color** color picker | Empty | The open tab, and a tab you hover. |
-| **Active Background** color picker | Empty | Also the content background and the Bleed color, unless you set those. |
+| **Active Color** color picker | `var(--black, #000)` | The open tab, and a tab you hover. |
+| **Active Background** color picker | `var(--white, #fff)` | Also the content background and the Bleed color, unless you set those. |
 
 ### Arrow & Icon
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Arrow Color** color picker | Empty |  |
-| **Arrow Size** size field | `16px` |  |
-| **Icon Size** size field | `24px` | The icon before a tab's name (DWC Tab > Label Icon). |
-| **Icon Gap** size field | `12px` |  |
-| **Icon Color** color picker | Empty | SVG icons that use the text color. Empty = the tab's text color. |
+| **Arrow Color** color picker | `gray` |  |
+| **Arrow Size** size field | `1rem` |  |
+| **Icon Size** size field | `1.5rem` | The icon before a tab's name (DWC Tab > Label Icon). |
+| **Icon Gap** size field | `0.75rem` |  |
+| **Icon Color** color picker | `currentColor` | SVG icons that use the text color. Empty = the tab's text color. |
 
 ### Content
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Background** color picker | Empty |  |
-| **Padding** size field | `28px` |  |
-| **Height** size field | `450px` | Height of the tab area until the tabs have loaded. After that it fits the open tab. |
+| **Background** color picker | `var(--tab-list-item-active-bg)` (Tabs > Active Background) |  |
+| **Padding** size field | `1.75rem` |  |
+| **Height** size field | `28.125rem` | Height of the tab area until the tabs have loaded. After that it fits the open tab. |
 | **Width** size field | `100%` | Width of a tab's content. A Tabbed Hero uses 70%. |
 
 ### Divider
@@ -94,7 +94,7 @@ See [Tabbed Navigation](../tabbed-navigation.md).
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Divider** toggle | Off | A line between the tab list and the content. |
-| **Color** color picker | Empty | Shows when **Divider** is on. |
+| **Color** color picker | `rgb(0 0 0 / 20%)` | Shows when **Divider** is on. |
 | **Width** size field | `1px` | Shows when **Divider** is on. |
 | **Inset** size field | `0px` | Space above and below the line. Shows when **Divider** is on. |
 
@@ -103,8 +103,8 @@ See [Tabbed Navigation](../tabbed-navigation.md).
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Bleed** toggle | On | The open tab's background runs into the content, so the two look joined. |
-| **Background** color picker | Empty | Empty = the tabs' Active Background. Shows when **Bleed** is on. |
-| **Height** size field | `44px` | Match it to your tab height. Shows when **Bleed** is on. |
+| **Background** color picker | `var(--tab-list-item-active-bg)` (Tabs > Active Background) | Empty = the tabs' Active Background. Shows when **Bleed** is on. |
+| **Height** size field | `2.75rem` | Match it to your tab height. Shows when **Bleed** is on. |
 
 ### Mobile Back Button
 
@@ -112,6 +112,6 @@ See [Tabbed Navigation](../tabbed-navigation.md).
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Text Color** color picker | Empty | Empty: in the menu, the DWC Nav back button color. On a page, the tabs' Active Color. |
-| **Background** color picker | Empty | Empty: in the menu, the mobile menu background. On a page, the tab content background. |
+| **Text Color** color picker | `var(--black, #000)` | Empty: in the menu, the DWC Nav back button color. On a page, the tabs' Active Color. |
+| **Background** color picker | `var(--mobile-menu-bg)` (DWC Nav > Mobile Menu > Background) | Empty: in the menu, the mobile menu background. On a page, the tab content background. |
 <!-- settings:end -->

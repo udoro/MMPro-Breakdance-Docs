@@ -40,18 +40,18 @@ Turn on **Custom Link Content** to build the item from your own elements. See [B
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Color** color picker | Empty |  |
-| **Hover Color** color picker | Empty |  |
-| **Background** color picker | Empty |  |
-| **Hover Background** color picker | Empty |  |
+| **Color** color picker | `var(--black, #000)` |  |
+| **Hover Color** color picker | `var(--primary-clr)` (DWC Nav > Colors > Primary Color) |  |
+| **Background** color picker | `initial` |  |
+| **Hover Background** color picker | `hsl(from var(--primary-clr, crimson) h s l / 0.05)` |  |
 
 ### Badge
 
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Font Size** size field | `0.75rem` |  |
-| **Color** color picker | Empty |  |
-| **Background** color picker | Empty |  |
+| **Color** color picker | `#fff` |  |
+| **Background** color picker | `#000` |  |
 | **Radius** size field | `0.5em` |  |
 | **Inline Padding** size field | `0.5em` | Left and right. |
 | **Block Padding** size field | `0.1em` | Top and bottom. |

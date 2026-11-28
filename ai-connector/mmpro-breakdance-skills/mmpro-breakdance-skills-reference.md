@@ -30,13 +30,13 @@ Goes: Top level of a header template (parent id 1).
 | `content.accessibility.skip_link` | boolean | `true` | Skip Link. A hidden "Skip to content" link that keyboard users reach first. |
 | `content.accessibility.skip_links` | array of `{target, label}` |  | Skip Links. Where each skip link jumps to. Empty list = the main content is found automatically. Only when content.accessibility.skip_link is set. |
 | `content.builder.dark_background` | boolean | `false` | Dark Background Preview. Darkens the canvas so a white logo or menu is easy to see. Builder only: no effect on the live site. |
-| `design.header.bg` | string (color) |  | Background |
+| `design.header.bg` | string (color) | CSS: var(--white, #fff) | Background |
 | `design.header.blur` | `{number, unit, style}` | CSS: 10px | Blur. Blurs the page behind the header (frosted glass). |
 | `design.header.inline_padding` | `{number, unit, style}` | CSS: 1rem | Inline Padding. Per breakpoint: an object keyed by breakpoint id. |
 | `design.header.block_padding` | `{number, unit, style}` | CSS: 0.5rem | Block Padding. Per breakpoint: an object keyed by breakpoint id. |
 | `design.header.min_height` | `{number, unit, style}` | CSS: 0px | Min Height. Per breakpoint: an object keyed by breakpoint id. |
-| `design.sticky.bg` | string (color) |  | Sticky Background. Header background once the page has scrolled. |
-| `design.sticky.scroll_margin` | `{number, unit, style}` |  | Scroll Margin. Space kept above a section when an anchor link (#about) scrolls to it, so the sticky header does not cover it. |
+| `design.sticky.bg` | string (color) | CSS: var(--header-bg) (Header > Background) | Sticky Background. Header background once the page has scrolled. |
+| `design.sticky.scroll_margin` | `{number, unit, style}` | CSS: var(--dwc-header-div-height) | Scroll Margin. Space kept above a section when an anchor link (#about) scrolls to it, so the sticky header does not cover it. |
 | `design.sticky.special_styles` | boolean | `false` | Special Sticky/Overlay Styles. Lets the header, menu items, logo and toggle use different colors before and after scrolling. Set them in Sticky/Overlay States. Needs Sticky Header. |
 | `design.states.before.bg` | string (color) |  | Header Background. The whole header, every row. Only when design.sticky.special_styles is set. |
 | `design.states.before.text` | string (color) |  | Text Color. Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. Only when design.sticky.special_styles is set. |
@@ -72,25 +72,25 @@ Goes: Top level of a header template (parent id 1).
 | `design.states.mobile_open.logo` | string (color) |  | Logo Color. Text and SVG logos. Overrides SVG Color for the logo. Image logos keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.mobile_open.toggle` | string (color) |  | Toggle Color. The mobile menu toggle and its label. Only when design.sticky.special_styles is set. |
 | `design.overlay.width` | `{number, unit, style}` | CSS: 100% | Width |
-| `design.overlay.bg` | string (color) |  | Background. Background before scrolling. Use a transparent color for a see-through header. |
-| `design.overlay.active_bg` | string (color) |  | Active Background. Background while a dropdown is open or a menu item is hovered. |
+| `design.overlay.bg` | string (color) | CSS: var(--header-bg) (Header > Background) | Background. Background before scrolling. Use a transparent color for a see-through header. |
+| `design.overlay.active_bg` | string (color) | CSS: var(--header-bg) (Header > Background) | Active Background. Background while a dropdown is open or a menu item is hovered. |
 | `design.overlay.radius` | `{number, unit, style}` | CSS: 0px | Radius |
 | `design.overlay.remove_top_radius` | boolean | `false` | Remove Top Radius. Square top corners on the menu row, for a header that touches the top of the screen. |
 | `design.overlay.inset_inline` | `{number, unit, style}` | CSS: 0px | Inset Inline. Space between the header and the left and right screen edges. |
 | `design.overlay.inset_block` | `{number, unit, style}` | CSS: 0px | Inset Block. Space between the header and the top of the screen. |
-| `design.overlay.shadow` | `{shadows: [...], style}` |  | Shadow |
-| `design.overlay.section_offset` | `{number, unit, style}` |  | Section Offset Padding. Top padding added to the first section when Offset Section Padding is on. |
+| `design.overlay.shadow` | `{shadows: [...], style}` | CSS: 0px 2px 20px rgb(0 0 0 / 20%) | Shadow |
+| `design.overlay.section_offset` | `{number, unit, style}` | CSS: clamp(10.3125rem, 11.1277rem + -2.7174vw, 8.75rem) | Section Offset Padding. Top padding added to the first section when Offset Section Padding is on. |
 | `design.overlay.fallback_section_padding` | `{number, unit, style}` | CSS: 83px | Fallback Section Padding. Used when the first section has no padding of its own. |
-| `design.skip_link.bg` | string (color) |  | Background |
-| `design.skip_link.hover_bg` | string (color) |  | Hover Background |
-| `design.skip_link.color` | string (color) |  | Text Color |
-| `design.skip_link.hover_color` | string (color) |  | Hover Text Color |
+| `design.skip_link.bg` | string (color) | CSS: #111 | Background |
+| `design.skip_link.hover_bg` | string (color) | CSS: #111 | Hover Background |
+| `design.skip_link.color` | string (color) | CSS: var(--white, #fff) | Text Color |
+| `design.skip_link.hover_color` | string (color) | CSS: var(--white, #fff) | Hover Text Color |
 | `design.skip_link.font_size` | `{number, unit, style}` | CSS: 1rem | Font Size |
 | `design.skip_link.font_weight` | string | CSS: 600 | Font Weight |
 | `design.skip_link.padding_inline` | `{number, unit, style}` | CSS: 1.25rem | Inline Padding. Left and right. |
 | `design.skip_link.padding_block` | `{number, unit, style}` |  | Block Padding. Top and bottom. |
-| `design.skip_link.outline` | string | CSS: 3px solid #4da3ff | Focus Outline |
-| `design.skip_link.shadow` | `{shadows: [...], style}` |  | Shadow |
+| `design.skip_link.outline` | string | CSS: 3px solid var(--primary, #4da3ff) | Focus Outline |
+| `design.skip_link.shadow` | `{shadows: [...], style}` | CSS: 0 4px 16px rgba(0, 0, 0, 0.25) | Shadow |
 
 ## DWC Menu Row
 
@@ -100,8 +100,8 @@ Goes: direct child of DWCHeader.
 
 | Path | Value | Default | Notes |
 | --- | --- | --- | --- |
-| `design.row.bg` | string (color) |  | Background |
-| `design.row.sticky_bg` | string (color) |  | Sticky Background. Row background once the page has scrolled (needs Sticky Header). |
+| `design.row.bg` | string (color) | CSS: var(--white, #fff) | Background |
+| `design.row.sticky_bg` | string (color) | CSS: var(--header-bg) (Row > Background) | Sticky Background. Row background once the page has scrolled (needs Sticky Header). |
 | `design.row.container_width` | `{number, unit, style}` | CSS: 1366px | Container Width. Maximum width of the row content. Per breakpoint: an object keyed by breakpoint id. |
 | `design.layout_v2` | Breakdance layout preset (see get-element-schemas) | | Container Layout |
 
@@ -113,11 +113,11 @@ Goes: direct child of DWCHeader.
 
 | Path | Value | Default | Notes |
 | --- | --- | --- | --- |
-| `design.row.bg` | string (color) |  | Background |
-| `design.row.sticky_bg` | string (color) |  | Sticky Background. Row background once the page has scrolled (needs Sticky Header). |
-| `design.row.overlay_bg` | string (color) |  | Overlay Background. Row background before scrolling when Overlay Header is on. |
+| `design.row.bg` | string (color) | CSS: var(--white, #fff) | Background |
+| `design.row.sticky_bg` | string (color) | CSS: var(--header-bg) (Row > Background) | Sticky Background. Row background once the page has scrolled (needs Sticky Header). |
+| `design.row.overlay_bg` | string (color) | CSS: var(--header-bg) (Row > Background) | Overlay Background. Row background before scrolling when Overlay Header is on. |
 | `design.row.container_width` | `{number, unit, style}` | CSS: 1366px | Container Width. Maximum width of the row content. Per breakpoint: an object keyed by breakpoint id. |
-| `design.row.inline_padding` | `{number, unit, style}` |  | Inline Padding. Per breakpoint: an object keyed by breakpoint id. |
+| `design.row.inline_padding` | `{number, unit, style}` | CSS: var(--header-inline-padding) (DWC Header > Header > Inline Padding) | Inline Padding. Per breakpoint: an object keyed by breakpoint id. |
 | `design.row.block_padding` | `{number, unit, style}` | CSS: 0px | Block Padding. Per breakpoint: an object keyed by breakpoint id. |
 | `design.layout_v2` | Breakdance layout preset (see get-element-schemas) | | Container Layout |
 
@@ -187,137 +187,137 @@ Goes: inside DWCMenuRow (any depth).
 | `content.advanced.spa` | boolean | `false` | Re-init On URL Change. For sites that change pages without a full reload (page transition plugins). |
 | `content.advanced.breakin_list` | boolean | `false` | Breakin Into Nav List. Elements moved into the mobile menu with the data-breakin attribute go into the menu list, not below it. |
 | `content.advanced.gutter` | number | `25` | Dropdown Edge Gutter (px). The smallest space between a dropdown and the edge of the screen. |
-| `design.colors.primary` | string (color) |  | Primary Color. The accent color: hover color, active underline, CTA hover and more. |
-| `design.items.color` | string (color) |  | Color |
-| `design.items.hover_color` | string (color) |  | Hover Color |
-| `design.items.active_color` | string (color) |  | Active Color. The item of the page being viewed. |
-| `design.items.bg` | string (color) |  | Background |
-| `design.items.hover_bg` | string (color) |  | Hover Background |
-| `design.items.active_bg` | string (color) |  | Active Background. The background of the current page's menu item. |
+| `design.colors.primary` | string (color) | CSS: var(--primary, crimson) | Primary Color. The accent color: hover color, active underline, CTA hover and more. |
+| `design.items.color` | string (color) | CSS: var(--black, #000) | Color |
+| `design.items.hover_color` | string (color) | CSS: var(--primary-clr) (Colors > Primary Color) | Hover Color |
+| `design.items.active_color` | string (color) | CSS: var(--menu-item-hover-clr) (Menu Items > Hover Color) | Active Color. The item of the page being viewed. |
+| `design.items.bg` | string (color) | CSS: initial | Background |
+| `design.items.hover_bg` | string (color) | CSS: hsl(from var(--primary-clr, crimson) h s l / 0.05) | Hover Background |
+| `design.items.active_bg` | string (color) | CSS: initial | Active Background. The background of the current page's menu item. |
 | `design.items.font_size` | `{number, unit, style}` | CSS: 0.75rem | Font Size |
 | `design.items.font_weight` | string | CSS: 500 | Font Weight |
-| `design.items.inline_padding` | `{number, unit, style}` |  | Inline Padding |
+| `design.items.inline_padding` | `{number, unit, style}` | CSS: clamp(0.75rem, 0.61rem + 0.56vw, 1.1rem) | Inline Padding |
 | `design.items.block_padding` | `{number, unit, style}` | CSS: 1rem | Block Padding |
-| `design.items.border_width` | `{number, unit, style}` | CSS: 1px | Border Width |
-| `design.items.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None |  | Border Style. Empty: solid. |
+| `design.items.border_width` | `{number, unit, style}` | CSS: none | Border Width |
+| `design.items.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None | CSS: solid | Border Style. Empty: solid. |
 | `design.items.border_color` | string (color) |  | Border Color |
 | `design.items.radius` | `{number, unit, style}` | CSS: 50vw | Radius |
 | `design.items.gap` | `{number, unit, style}` | CSS: 0rem | Gap Between Items. Space between the top-level menu items. |
-| `design.items.active_border_color` | string (color) |  | Active Underline Color. The color of the current page's underline. Set Active Underline Height above 0 to show it. |
+| `design.items.active_border_color` | string (color) | CSS: var(--primary-clr) (Colors > Primary Color) | Active Underline Color. The color of the current page's underline. Set Active Underline Height above 0 to show it. |
 | `design.items.active_border_height` | `{number, unit, style}` | CSS: 0px | Active Underline Height. An underline under the current page's item. Above 0 shows it. |
 | `design.items.hover_effect` | `"Default"` None, `"roll"` Text Roll | `"Default"` | Hover Effect. None: only the colours change. Text Roll: the text rolls up on hover (desktop). |
 | `design.items.roll_padding` | `{number, unit, style}` | CSS: 1rem | Text Roll Padding. Only when design.items.hover_effect equals "roll". |
 | `design.arrows.arrow_visibility` | `"default"` Show, `"hide"` Hide, `"hide on mobile"` Hide on Mobile, `"hide on desktop"` Hide on Desktop | `"default"` | Arrow Visibility. The arrows next to dropdown items. |
 | `design.arrows.size` | `{number, unit, style}` | CSS: 1.2em | Size |
-| `design.arrows.color` | string (color) |  | Color |
-| `design.arrows.hover_color` | string (color) |  | Hover Color |
+| `design.arrows.color` | string (color) | CSS: var(--menu-item-clr) (Menu Items > Color) | Color |
+| `design.arrows.hover_color` | string (color) | CSS: var(--menu-item-hover-clr) (Menu Items > Hover Color) | Hover Color |
 | `design.arrows.gap` | `{number, unit, style}` | CSS: 0.625rem | Gap. Space between the text and its arrow. |
 | `design.dropdowns.offset_gap` | `{number, unit, style}` | CSS: 0px | Offset Gap. Space between the header and the dropdowns. |
 | `design.dropdowns.caret` | boolean | `false` | Caret. A small pointer above the open dropdown. It is as tall as the Offset Gap plus the border size, so set an Offset Gap to see it. |
-| `design.dropdowns.bg` | string (color) |  | Background |
-| `design.dropdowns.shadow` | `{shadows: [...], style}` |  | Shadow |
+| `design.dropdowns.bg` | string (color) | CSS: var(--white, #fff) | Background |
+| `design.dropdowns.shadow` | `{shadows: [...], style}` | CSS: 0px 5px 50px -10px rgb(0 0 0 / 20%) | Shadow |
 | `design.dropdowns.radius` | `{number, unit, style}` | CSS: 0rem | Radius |
 | `design.dropdowns.border_size` | `{number, unit, style}` | CSS: 1px | Border Size |
-| `design.dropdowns.border_color` | string (color) |  | Border Color |
+| `design.dropdowns.border_color` | string (color) | CSS: transparent | Border Color |
 | `design.dropdowns.buffer_height` | `{number, unit, style}` | CSS: inherit | Hover Buffer Height. An invisible area under the menu items that keeps a dropdown open while the mouse moves down to it. |
 | `design.dropdowns.preview_buffer` | boolean | `false` | Preview Buffer Zone. Shows the buffer areas. Builder only: no effect on the live site. |
 | `design.nested.width` | `{number, unit, style}` | CSS: 200px | Nested Dropdown Width. Width of the dropdown lists. Each DWC Dropdown can override it (Design > Panel). |
 | `design.nested.offset_gap` | `{number, unit, style}` | CSS: 0px | Nested Offset Gap. Space between a dropdown and the nested dropdown that opens beside it. |
-| `design.nested.inline_padding` | `{number, unit, style}` |  | Inline Padding. Space inside the panel, left and right. |
-| `design.nested.block_padding` | `{number, unit, style}` |  | Block Padding. Space inside the panel, top and bottom. |
+| `design.nested.inline_padding` | `{number, unit, style}` | CSS: min(calc(var(--dropdown-item-radius) / 3), 0.5em) | Inline Padding. Space inside the panel, left and right. |
+| `design.nested.block_padding` | `{number, unit, style}` | CSS: var(--dropdown-content-inline-padding) (Nested Dropdowns > Inline Padding) | Block Padding. Space inside the panel, top and bottom. |
 | `design.nested.blend` | boolean | `true` | Blend Open Dropdowns. Where open dropdowns touch, their corners are square, so they read as one panel. |
 | `design.nested.active_overlay` | boolean | `true` | Active Overlay. Dims the parent dropdown while a nested dropdown is open. |
-| `design.nested.overlay_color` | string (color) |  | Active Overlay Color. Only when design.nested.active_overlay is set. |
+| `design.nested.overlay_color` | string (color) | CSS: rgb(30 50 100 / 10%) | Active Overlay Color. Only when design.nested.active_overlay is set. |
 | `design.nested.inactive_blur` | `{number, unit, style}` | CSS: 0px | Inactive Blur. Blurs the parent dropdown while a nested dropdown is open. Only when design.nested.active_overlay is set. |
 | `design.nested.buffer_width` | `{number, unit, style}` | CSS: 50px | Nested Buffer Width. An invisible area beside nested dropdowns that keeps them open while the mouse moves across. |
-| `design.dd_items.color` | string (color) |  | Color |
-| `design.dd_items.hover_color` | string (color) |  | Hover Color |
-| `design.dd_items.bg` | string (color) |  | Background |
-| `design.dd_items.hover_bg` | string (color) |  | Hover Background |
-| `design.dd_items.font_size` | `{number, unit, style}` |  | Font Size |
-| `design.dd_items.inline_padding` | `{number, unit, style}` |  | Inline Padding |
-| `design.dd_items.block_padding` | `{number, unit, style}` |  | Block Padding |
-| `design.dd_items.radius` | `{number, unit, style}` |  | Radius |
+| `design.dd_items.color` | string (color) | CSS: var(--black, #000) | Color |
+| `design.dd_items.hover_color` | string (color) | CSS: var(--menu-item-hover-clr) (Menu Items > Hover Color) | Hover Color |
+| `design.dd_items.bg` | string (color) | CSS: initial | Background |
+| `design.dd_items.hover_bg` | string (color) | CSS: hsl(from var(--primary-clr) h s l / 5%) | Hover Background |
+| `design.dd_items.font_size` | `{number, unit, style}` | CSS: var(--menu-item-font-size) (Menu Items > Font Size) | Font Size |
+| `design.dd_items.inline_padding` | `{number, unit, style}` | CSS: var(--menu-item-inline-padding) (Menu Items > Inline Padding) | Inline Padding |
+| `design.dd_items.block_padding` | `{number, unit, style}` | CSS: var(--menu-item-block-padding) (Menu Items > Block Padding) | Block Padding |
+| `design.dd_items.radius` | `{number, unit, style}` | CSS: var(--dropdown-content-border-radius) (Dropdowns > Radius) | Radius |
 | `design.dd_items.indent` | `{number, unit, style}` | CSS: 0.6rem | Indent. How far nested items are indented in the mobile menu (Submenu Reveal: Expand). |
 | `design.dd_items.indent_line` | string | CSS: solid 1px rgb(40 60 150 / 20%) | Indent Line. The line on the left of an open submenu when Submenu Reveal is Accordion. Written as a border: style, width, color. |
-| `design.dd_items.indent_bg` | string (color) |  | Indent Background. The background of an open submenu when Submenu Reveal is Accordion. |
+| `design.dd_items.indent_bg` | string (color) | CSS: rgb(40 60 150 / 5%) | Indent Background. The background of an open submenu when Submenu Reveal is Accordion. |
 | `design.mega.width` | string |  | Mega Menu Width. Width of every mega menu: a size in px, or the selector of an element to match its width. For full width, enter #dwc-header. Each DWC Mega Menu can override it (Content > Panel). |
 | `design.mega.inner_width` | `{number, unit, style}` | CSS: 100% | Inner Width. Maximum width of the content inside a mega menu, for example 1200px inside a full-width panel. |
 | `design.backdrop.hide` | boolean | `false` | Hide Nav Backdrop. Removes the shaded layer behind open dropdowns and the mobile menu. |
 | `design.backdrop.inside_header` | boolean | `false` | Backdrop Inside Header. Puts the backdrop inside the header instead of over the whole page. Only when design.backdrop.hide is not set. |
 | `design.backdrop.blur` | `{number, unit, style}` | CSS: 0px | Blur. Only when design.backdrop.hide is not set. |
-| `design.backdrop.color` | string (color) |  | Color. Only when design.backdrop.hide is not set. |
-| `design.animation.bg` | string (color) |  | Background. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
-| `design.animation.border_width` | `{number, unit, style}` |  | Border Width. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
-| `design.animation.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None |  | Border Style. Empty: solid. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
+| `design.backdrop.color` | string (color) | CSS: rgba(0 0 0 / 30%) | Color. Only when design.backdrop.hide is not set. |
+| `design.animation.bg` | string (color) | CSS: var(--dropdown-content-bg) (Dropdowns > Background) | Background. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
+| `design.animation.border_width` | `{number, unit, style}` | CSS: var(--dropdown-content-border-size) solid var(--dropdown-content-border-color) | Border Width. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
+| `design.animation.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None | CSS: solid | Border Style. Empty: solid. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
 | `design.animation.border_color` | string (color) |  | Border Color. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
-| `design.animation.shadow` | `{shadows: [...], style}` |  | Shadow. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
+| `design.animation.shadow` | `{shadows: [...], style}` | CSS: 0 0 30px rgb(39 50 59 / 10%) | Shadow. Only when content.animation.stripe is set or content.animation.adaptive_height is set. |
 | `design.animation.stripe_radius` | `{number, unit, style}` | CSS: 1rem | Stripe Radius. Only when content.animation.stripe is set or content.animation.adaptive_height is set. Only when content.animation.stripe is set. |
-| `design.cta.cta1.color` | string (color) |  | Text Color. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta1.bg` | string (color) |  | Background. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta1.hover_color` | string (color) |  | Hover Text Color. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta1.hover_bg` | string (color) |  | Hover Background. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta1.inline_padding` | `{number, unit, style}` |  | Inline Padding. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta1.block_padding` | `{number, unit, style}` |  | Block Padding. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta1.border_width` | `{number, unit, style}` | CSS: 1px | Border Width. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta1.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None |  | Border Style. Empty: solid. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta1.color` | string (color) | CSS: var(--white, #fff) | Text Color. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta1.bg` | string (color) | CSS: var(--black, #000) | Background. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta1.hover_color` | string (color) | CSS: var(--white, #fff) | Hover Text Color. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta1.hover_bg` | string (color) | CSS: var(--primary-clr) (Colors > Primary Color) | Hover Background. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta1.inline_padding` | `{number, unit, style}` | CSS: var(--cta-inline-padding) | Inline Padding. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta1.block_padding` | `{number, unit, style}` | CSS: var(--cta-block-padding) | Block Padding. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta1.border_width` | `{number, unit, style}` | CSS: none | Border Width. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta1.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None | CSS: solid | Border Style. Empty: solid. Only when content.cta.last_item_button not equals "false". |
 | `design.cta.cta1.border_color` | string (color) |  | Border Color. Only when content.cta.last_item_button not equals "false". |
 | `design.cta.cta1.radius` | `{number, unit, style}` | CSS: 50vw | Radius. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta2.color` | string (color) |  | Text Color. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta2.bg` | string (color) |  | Background. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta2.hover_color` | string (color) |  | Hover Text Color. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta2.hover_bg` | string (color) |  | Hover Background. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta2.inline_padding` | `{number, unit, style}` |  | Inline Padding. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta2.block_padding` | `{number, unit, style}` |  | Block Padding. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta2.border_width` | `{number, unit, style}` | CSS: 1px | Border Width. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta2.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None |  | Border Style. Empty: solid. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta2.color` | string (color) | CSS: var(--white, #fff) | Text Color. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta2.bg` | string (color) | CSS: var(--black, #000) | Background. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta2.hover_color` | string (color) | CSS: var(--white, #fff) | Hover Text Color. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta2.hover_bg` | string (color) | CSS: var(--primary-clr) (Colors > Primary Color) | Hover Background. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta2.inline_padding` | `{number, unit, style}` | CSS: var(--cta-inline-padding) | Inline Padding. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta2.block_padding` | `{number, unit, style}` | CSS: var(--cta-block-padding) | Block Padding. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta2.border_width` | `{number, unit, style}` | CSS: var(--menu-cta-border) (CTA Button (last) > Border Width) | Border Width. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta2.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None | CSS: solid | Border Style. Empty: solid. Only when content.cta.last_item_button not equals "false". |
 | `design.cta.cta2.border_color` | string (color) |  | Border Color. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta2.radius` | `{number, unit, style}` | CSS: 50vw | Radius. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta3.color` | string (color) |  | Text Color. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta3.bg` | string (color) |  | Background. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta3.hover_color` | string (color) |  | Hover Text Color. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta3.hover_bg` | string (color) |  | Hover Background. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta3.inline_padding` | `{number, unit, style}` |  | Inline Padding. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta3.block_padding` | `{number, unit, style}` |  | Block Padding. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta3.border_width` | `{number, unit, style}` | CSS: 1px | Border Width. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta3.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None |  | Border Style. Empty: solid. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta2.radius` | `{number, unit, style}` | CSS: var(--menu-cta-radius) (CTA Button (last) > Radius) | Radius. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta3.color` | string (color) | CSS: var(--white, #fff) | Text Color. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta3.bg` | string (color) | CSS: var(--black, #000) | Background. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta3.hover_color` | string (color) | CSS: var(--white, #fff) | Hover Text Color. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta3.hover_bg` | string (color) | CSS: var(--primary-clr) (Colors > Primary Color) | Hover Background. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta3.inline_padding` | `{number, unit, style}` | CSS: var(--cta-inline-padding) | Inline Padding. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta3.block_padding` | `{number, unit, style}` | CSS: var(--cta-block-padding) | Block Padding. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta3.border_width` | `{number, unit, style}` | CSS: var(--menu-cta-border) (CTA Button (last) > Border Width) | Border Width. Only when content.cta.last_item_button not equals "false". |
+| `design.cta.cta3.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None | CSS: solid | Border Style. Empty: solid. Only when content.cta.last_item_button not equals "false". |
 | `design.cta.cta3.border_color` | string (color) |  | Border Color. Only when content.cta.last_item_button not equals "false". |
-| `design.cta.cta3.radius` | `{number, unit, style}` | CSS: 50vw | Radius. Only when content.cta.last_item_button not equals "false". |
-| `design.mobile_menu.width` | `{number, unit, style}` | CSS: 450px | Width |
-| `design.mobile_menu.bg` | string (color) |  | Background |
-| `design.mobile_menu.radius` | `{number, unit, style}` |  | Radius |
-| `design.mobile_menu.top_bg` | string (color) |  | Top Bar Background. Used when Fullscreen is on or Transparent Mobile Top is off. |
-| `design.mobile_menu.speed` | number | `1.2` | Speed. Opening and closing speed of the mobile menu. |
-| `design.mobile_menu.easing` | string | CSS: ease | Easing |
+| `design.cta.cta3.radius` | `{number, unit, style}` | CSS: var(--menu-cta-radius) (CTA Button (last) > Radius) | Radius. Only when content.cta.last_item_button not equals "false". |
+| `design.mobile_menu.width` | `{number, unit, style}` | CSS: min(450px, 100%) | Width |
+| `design.mobile_menu.bg` | string (color) | CSS: var(--header-bg) (DWC Header > Header > Background) | Background |
+| `design.mobile_menu.radius` | `{number, unit, style}` | CSS: var(--overlay-header-radius) (DWC Header > Overlay > Radius) | Radius |
+| `design.mobile_menu.top_bg` | string (color) | CSS: var(--header-bg) (DWC Header > Header > Background) | Top Bar Background. Used when Fullscreen is on or Transparent Mobile Top is off. |
+| `design.mobile_menu.speed` | number | CSS: 1.2 | Speed. Opening and closing speed of the mobile menu. |
+| `design.mobile_menu.easing` | string | CSS: cubic-bezier(0.3, 0.68, 0.1, 1) | Easing |
 | `design.mobile_menu.slide_distance` | `{number, unit, style}` | CSS: 100% | Submenu Slide-out Distance. How far to the side a closed submenu waits. It slides in from there when it opens, and back when it closes. Below 100%, set Submenu Slide-out Opacity to 0 so it stays hidden. |
-| `design.mobile_menu.slide_opacity` | number | `1` | Submenu Slide-out Opacity. Opacity of a submenu at that position. It fades from this as it slides in, and back to it as it closes. |
+| `design.mobile_menu.slide_opacity` | number | CSS: 1 | Submenu Slide-out Opacity. Opacity of a submenu at that position. It fades from this as it slides in, and back to it as it closes. |
 | `design.mobile_menu.logo_size` | `{number, unit, style}` | CSS: 60px | Mobile Logo Size |
-| `design.mobile_items.color` | string (color) |  | Color |
-| `design.mobile_items.hover_color` | string (color) |  | Hover Color |
-| `design.mobile_items.bg` | string (color) |  | Background |
+| `design.mobile_items.color` | string (color) | CSS: var(--black, #000) | Color |
+| `design.mobile_items.hover_color` | string (color) | CSS: var(--primary-clr) (Colors > Primary Color) | Hover Color |
+| `design.mobile_items.bg` | string (color) | CSS: initial | Background |
 | `design.mobile_items.font_size` | `{number, unit, style}` | CSS: 1.125rem | Font Size |
-| `design.mobile_items.font_weight` | string | CSS: desktop weight | Font Weight |
+| `design.mobile_items.font_weight` | string | CSS: 500 | Font Weight |
 | `design.mobile_items.border_width` | `{number, unit, style}` | CSS: 1px | Border Width |
-| `design.mobile_items.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None |  | Border Style. Empty: solid. |
+| `design.mobile_items.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None | CSS: solid | Border Style. Empty: solid. |
 | `design.mobile_items.border_color` | string (color) |  | Border Color |
 | `design.mobile_items.remove_borders` | boolean | `false` | Remove Menu Item Borders. Removes the lines between the mobile menu items. |
-| `design.mobile_items.inline_padding` | `{number, unit, style}` |  | Inline Padding |
-| `design.mobile_items.block_padding` | `{number, unit, style}` |  | Block Padding |
-| `design.mobile_items.expanded_color` | string (color) |  | Expanded Parent Color. The text of an open parent item when Submenu Reveal is Accordion. |
-| `design.mobile_items.expanded_bg` | string (color) |  | Expanded Parent Background. The background of an open parent item when Submenu Reveal is Accordion. |
+| `design.mobile_items.inline_padding` | `{number, unit, style}` | CSS: clamp(0.75rem, 0.61rem + 0.56vw, 1.1rem) | Inline Padding |
+| `design.mobile_items.block_padding` | `{number, unit, style}` | CSS: 1rem | Block Padding |
+| `design.mobile_items.expanded_color` | string (color) | CSS: var(--white, #fff) | Expanded Parent Color. The text of an open parent item when Submenu Reveal is Accordion. |
+| `design.mobile_items.expanded_bg` | string (color) | CSS: var(--black, #000) | Expanded Parent Background. The background of an open parent item when Submenu Reveal is Accordion. |
 | `design.mobile_cta.width` | `{number, unit, style}` | CSS: 100% | Max Width. The widest a CTA button gets in the mobile menu. |
 | `design.mobile_cta.gap_offset` | `{number, unit, style}` | CSS: 0 | Gap Offset. Space between 2 or 3 CTA buttons in the mobile menu. |
 | `design.mobile_cta.breakout_gap` | `{number, unit, style}` | CSS: 1.25rem | Breakout Gap. Space between a CTA moved into the header (Relocation: Move to header) and the mobile toggle. |
 | `design.breakout.border_width` | `{number, unit, style}` | CSS: 1px | Border Width |
-| `design.breakout.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None |  | Border Style. Empty: solid. |
+| `design.breakout.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None | CSS: solid | Border Style. Empty: solid. |
 | `design.breakout.border_color` | string (color) |  | Border Color |
 | `design.breakout.inline_padding` | `{number, unit, style}` | CSS: 0.5em | Inline Padding |
 | `design.breakout.block_padding` | `{number, unit, style}` | CSS: 0.25em | Block Padding. Icon items (Appearance: Icon) use Mobile Menu Items > Block Padding instead. |
-| `design.back.color` | string (color) |  | Color |
+| `design.back.color` | string (color) | CSS: var(--black, #000) | Color |
 | `design.back.font_size` | `{number, unit, style}` | CSS: 1rem | Font Size |
 | `design.back.font_weight` | string | CSS: 500 | Font Weight |
 | `design.back.transform` | `"uppercase"` Uppercase, `"none"` None, `"capitalize"` Capitalize, `"lowercase"` Lowercase |  | Text Transform |
-| `design.back.bg` | string (color) |  | Background |
+| `design.back.bg` | string (color) | CSS: var(--mobile-menu-bg) (Mobile Menu > Background) | Background |
 | `design.back.icon_size` | `{number, unit, style}` | CSS: 20px | Icon Size |
 
 ## DWC Menu Item
@@ -338,13 +338,13 @@ Goes: direct child of DWCNav or DWCDropdown.
 | `content.relocation.return_bp` | breakpoint id string |  | Return To Menu Below. Below this breakpoint the item goes back into the mobile menu. Empty = it stays in the header. Only when content.relocation.mode equals "breakout". |
 | `content.relocation.target` | string |  | Target Container. The element the item moves into on mobile. Only when content.relocation.mode equals "breakinto". |
 | `content.relocation.at_bp` | breakpoint id string |  | At Breakpoint. Empty = the DWC Nav mobile breakpoint. Only when content.relocation.mode equals "breakinto". |
-| `design.item.color` | string (color) |  | Color |
-| `design.item.hover_color` | string (color) |  | Hover Color |
-| `design.item.bg` | string (color) |  | Background |
-| `design.item.hover_bg` | string (color) |  | Hover Background |
+| `design.item.color` | string (color) | CSS: var(--black, #000) | Color |
+| `design.item.hover_color` | string (color) | CSS: var(--primary-clr) (DWC Nav > Colors > Primary Color) | Hover Color |
+| `design.item.bg` | string (color) | CSS: initial | Background |
+| `design.item.hover_bg` | string (color) | CSS: hsl(from var(--primary-clr, crimson) h s l / 0.05) | Hover Background |
 | `design.badge.font_size` | `{number, unit, style}` | CSS: 0.75rem | Font Size |
-| `design.badge.color` | string (color) |  | Color |
-| `design.badge.bg` | string (color) |  | Background |
+| `design.badge.color` | string (color) | CSS: #fff | Color |
+| `design.badge.bg` | string (color) | CSS: #000 | Background |
 | `design.badge.radius` | `{number, unit, style}` | CSS: 0.5em | Radius |
 | `design.badge.padding_inline` | `{number, unit, style}` | CSS: 0.5em | Inline Padding. Left and right. |
 | `design.badge.padding_block` | `{number, unit, style}` |  | Block Padding. Top and bottom. |
@@ -366,9 +366,9 @@ Goes: direct child of DWCNav or DWCDropdown.
 | `content.general.visibility` | `"Default"` Always, `"hide-on-desktop"` Mobile only, `"hide-on-mobile"` Desktop only | `"Default"` | Visibility |
 | `content.panel.width` | `{number, unit, style}` | CSS: 200px | Width |
 | `content.panel.alignment` | `"left"` Left, `"center"` Center, `"right"` Right | `"left"` | Content Alignment. Lines the panel up with the left edge, centre or right edge of its menu item. |
-| `content.panel.bg` | string (color) |  | Background |
-| `content.panel.inline_padding` | `{number, unit, style}` |  | Inline Padding. Per breakpoint: an object keyed by breakpoint id. |
-| `content.panel.block_padding` | `{number, unit, style}` |  | Block Padding. Per breakpoint: an object keyed by breakpoint id. |
+| `content.panel.bg` | string (color) | CSS: var(--white, #fff) | Background |
+| `content.panel.inline_padding` | `{number, unit, style}` | CSS: min(calc(var(--dropdown-item-radius) / 3), 0.5em) | Inline Padding. Per breakpoint: an object keyed by breakpoint id. |
+| `content.panel.block_padding` | `{number, unit, style}` | CSS: var(--dropdown-content-inline-padding) (Panel > Inline Padding) | Block Padding. Per breakpoint: an object keyed by breakpoint id. |
 | `content.behaviour.equal_heights` | boolean | `false` | Equal Heights. All nested dropdowns inside this one get the same height. |
 | `content.behaviour.exclude_equal` | boolean | `false` | Exclude From Equal Height. This dropdown keeps its own height when its parent uses Equal Heights. |
 | `content.behaviour.parent_relative` | boolean | `false` | Parent Relative. This dropdown opens next to its item instead of lining up with the whole menu. |
@@ -377,19 +377,19 @@ Goes: direct child of DWCNav or DWCDropdown.
 | `design.arrow.no_arrow` | boolean | `false` | No Arrow |
 | `design.arrow.arrow_icon` | `{slug: "custom", name, iconSetSlug: "custom", svgCode: "<svg…>"}` |  | Custom Arrow Icon. Replaces the down arrow. Only when design.arrow.no_arrow is not set. |
 | `design.appearance.appearance` | `"default"` Text, `"button"` Button, `"icon"` Icon | `"default"` | Appearance. Button: a pill with the text. Icon: a round icon, for example a search or cart icon. Both sit at the end of the menu. |
-| `design.appearance.button.bg` | string (color) |  | Background. Only when design.appearance.appearance equals "button". |
-| `design.appearance.button.color` | string (color) |  | Text Color. Only when design.appearance.appearance equals "button". |
-| `design.appearance.button.hover_bg` | string (color) |  | Hover Background. Only when design.appearance.appearance equals "button". |
-| `design.appearance.button.hover_color` | string (color) |  | Hover Text Color. Only when design.appearance.appearance equals "button". |
+| `design.appearance.button.bg` | string (color) | CSS: var(--black, #000) | Background. Only when design.appearance.appearance equals "button". |
+| `design.appearance.button.color` | string (color) | CSS: var(--white, #fff) | Text Color. Only when design.appearance.appearance equals "button". |
+| `design.appearance.button.hover_bg` | string (color) | CSS: var(--black, #000) | Hover Background. Only when design.appearance.appearance equals "button". |
+| `design.appearance.button.hover_color` | string (color) | CSS: var(--white, #fff) | Hover Text Color. Only when design.appearance.appearance equals "button". |
 | `design.appearance.button.radius` | `{number, unit, style}` | CSS: 50vw | Radius. Only when design.appearance.appearance equals "button". |
 | `design.appearance.button.inline_padding` | `{number, unit, style}` | CSS: 1.5rem | Inline Padding. Only when design.appearance.appearance equals "button". |
 | `design.appearance.button.block_padding` | `{number, unit, style}` | CSS: 1rem | Block Padding. Only when design.appearance.appearance equals "button". |
 | `design.appearance.button.mobile_width` | `{number, unit, style}` | CSS: 200px | Width On Mobile. The button width in the mobile menu. Only when design.appearance.appearance equals "button". |
 | `design.appearance.icon.icon` | `{slug: "custom", name, iconSetSlug: "custom", svgCode: "<svg…>"}` |  | Icon. The icon in the round button, for example a search or bag icon. Empty = the Custom Arrow Icon (Design > Arrow), else a down arrow. Only when design.appearance.appearance equals "icon". |
-| `design.appearance.icon.bg` | string (color) |  | Background. Only when design.appearance.appearance equals "icon". |
-| `design.appearance.icon.hover_bg` | string (color) |  | Hover Background. Only when design.appearance.appearance equals "icon". |
-| `design.appearance.icon.icon_color` | string (color) |  | Icon Color. Only when design.appearance.appearance equals "icon". |
-| `design.appearance.icon.icon_hover_color` | string (color) |  | Icon Hover Color. Only when design.appearance.appearance equals "icon". |
+| `design.appearance.icon.bg` | string (color) | CSS: var(--black, #000) | Background. Only when design.appearance.appearance equals "icon". |
+| `design.appearance.icon.hover_bg` | string (color) | CSS: var(--black, #000) | Hover Background. Only when design.appearance.appearance equals "icon". |
+| `design.appearance.icon.icon_color` | string (color) | CSS: var(--white, #fff) | Icon Color. Only when design.appearance.appearance equals "icon". |
+| `design.appearance.icon.icon_hover_color` | string (color) | CSS: var(--white, #fff) | Icon Hover Color. Only when design.appearance.appearance equals "icon". |
 | `design.appearance.icon.icon_size` | `{number, unit, style}` | CSS: 0.875rem | Icon Size. Only when design.appearance.appearance equals "icon". |
 | `design.appearance.icon.diameter` | `{number, unit, style}` | CSS: 2.8125rem | Button Diameter. The width and height of the round button. Only when design.appearance.appearance equals "icon". |
 | `design.appearance.icon.radius` | `{number, unit, style}` | CSS: 50vw | Radius. Only when design.appearance.appearance equals "icon". |
@@ -411,9 +411,9 @@ Goes: direct child of DWCNav.
 | `content.panel.width` | string |  | Width. A size in px, or the selector of an element to match its width. For full width, enter #dwc-header. Empty = the DWC Nav Mega Menu Width. |
 | `content.panel.inner_width` | `{number, unit, style}` | CSS: 100% | Inner Width. Maximum width of the content inside the panel. |
 | `content.panel.alignment` | `"default"` Header Center, `"left"` Left, `"center"` Center, `"right"` Right | `"default"` | Content Alignment. Header Center: the panel is centred on the header. Left, Center, Right: lines the panel up with its menu item. |
-| `content.panel.bg` | string (color) |  | Background |
-| `content.panel.inline_padding` | `{number, unit, style}` |  | Inline Padding. Space inside the panel, left and right of your content. Per breakpoint: an object keyed by breakpoint id. |
-| `content.panel.block_padding` | `{number, unit, style}` |  | Block Padding. Space inside the panel, above and below your content. Per breakpoint: an object keyed by breakpoint id. |
+| `content.panel.bg` | string (color) | CSS: var(--white, #fff) | Background |
+| `content.panel.inline_padding` | `{number, unit, style}` | CSS: 0px | Inline Padding. Space inside the panel, left and right of your content. Per breakpoint: an object keyed by breakpoint id. |
+| `content.panel.block_padding` | `{number, unit, style}` | CSS: 0px | Block Padding. Space inside the panel, above and below your content. Per breakpoint: an object keyed by breakpoint id. |
 | `content.mobile_behaviour.submenu_reveal` | `"default"` Default, `"expand"` Accordion, `"slide"` Slide | `"default"` | Submenu Reveal (mobile). Default: uses DWC Nav > Mobile Menu > Submenu Reveal. |
 | `content.mobile_behaviour.breakout` | boolean | `false` | Breakout. On mobile, this mega menu opens from the header instead of inside the mobile menu. |
 | `content.mobile_behaviour.fill_screen` | boolean | `false` | Fill Screen. While the panel is open on mobile, it reaches the bottom of the screen. With Submenu Reveal: Slide it already does. Only when content.mobile_behaviour.breakout is set. |
@@ -422,19 +422,19 @@ Goes: direct child of DWCNav.
 | `design.arrow.no_arrow` | boolean | `false` | No Arrow |
 | `design.arrow.arrow_icon` | `{slug: "custom", name, iconSetSlug: "custom", svgCode: "<svg…>"}` |  | Custom Arrow Icon. Replaces the down arrow. Only when design.arrow.no_arrow is not set. |
 | `design.appearance.appearance` | `"default"` Text, `"button"` Button, `"icon"` Icon | `"default"` | Appearance. Button: a pill with the text. Icon: a round icon, for example a search or cart icon. Both sit at the end of the menu. |
-| `design.appearance.button.bg` | string (color) |  | Background. Only when design.appearance.appearance equals "button". |
-| `design.appearance.button.color` | string (color) |  | Text Color. Only when design.appearance.appearance equals "button". |
-| `design.appearance.button.hover_bg` | string (color) |  | Hover Background. Only when design.appearance.appearance equals "button". |
-| `design.appearance.button.hover_color` | string (color) |  | Hover Text Color. Only when design.appearance.appearance equals "button". |
+| `design.appearance.button.bg` | string (color) | CSS: var(--black, #000) | Background. Only when design.appearance.appearance equals "button". |
+| `design.appearance.button.color` | string (color) | CSS: var(--white, #fff) | Text Color. Only when design.appearance.appearance equals "button". |
+| `design.appearance.button.hover_bg` | string (color) | CSS: var(--black, #000) | Hover Background. Only when design.appearance.appearance equals "button". |
+| `design.appearance.button.hover_color` | string (color) | CSS: var(--white, #fff) | Hover Text Color. Only when design.appearance.appearance equals "button". |
 | `design.appearance.button.radius` | `{number, unit, style}` | CSS: 50vw | Radius. Only when design.appearance.appearance equals "button". |
 | `design.appearance.button.inline_padding` | `{number, unit, style}` | CSS: 1.5rem | Inline Padding. Only when design.appearance.appearance equals "button". |
 | `design.appearance.button.block_padding` | `{number, unit, style}` | CSS: 1rem | Block Padding. Only when design.appearance.appearance equals "button". |
 | `design.appearance.button.mobile_width` | `{number, unit, style}` | CSS: 200px | Width On Mobile. The button width in the mobile menu. Only when design.appearance.appearance equals "button". |
 | `design.appearance.icon.icon` | `{slug: "custom", name, iconSetSlug: "custom", svgCode: "<svg…>"}` |  | Icon. The icon in the round button, for example a search or bag icon. Empty = the Custom Arrow Icon (Design > Arrow), else a down arrow. Only when design.appearance.appearance equals "icon". |
-| `design.appearance.icon.bg` | string (color) |  | Background. Only when design.appearance.appearance equals "icon". |
-| `design.appearance.icon.hover_bg` | string (color) |  | Hover Background. Only when design.appearance.appearance equals "icon". |
-| `design.appearance.icon.icon_color` | string (color) |  | Icon Color. Only when design.appearance.appearance equals "icon". |
-| `design.appearance.icon.icon_hover_color` | string (color) |  | Icon Hover Color. Only when design.appearance.appearance equals "icon". |
+| `design.appearance.icon.bg` | string (color) | CSS: var(--black, #000) | Background. Only when design.appearance.appearance equals "icon". |
+| `design.appearance.icon.hover_bg` | string (color) | CSS: var(--black, #000) | Hover Background. Only when design.appearance.appearance equals "icon". |
+| `design.appearance.icon.icon_color` | string (color) | CSS: var(--white, #fff) | Icon Color. Only when design.appearance.appearance equals "icon". |
+| `design.appearance.icon.icon_hover_color` | string (color) | CSS: var(--white, #fff) | Icon Hover Color. Only when design.appearance.appearance equals "icon". |
 | `design.appearance.icon.icon_size` | `{number, unit, style}` | CSS: 0.875rem | Icon Size. Only when design.appearance.appearance equals "icon". |
 | `design.appearance.icon.diameter` | `{number, unit, style}` | CSS: 2.8125rem | Button Diameter. The width and height of the round button. Only when design.appearance.appearance equals "icon". |
 | `design.appearance.icon.radius` | `{number, unit, style}` | CSS: 50vw | Radius. Only when design.appearance.appearance equals "icon". |
@@ -460,20 +460,20 @@ Goes: anywhere.
 | `content.behaviour.aria_label` | string | `"Open Menu"` | Aria Label. What screen readers announce for the toggle. |
 | `content.behaviour.always_visible` | boolean | `false` | Always Visible. Shows the toggle on desktop too, and keeps it above a fullscreen mobile menu. |
 | `design.icon.size` | `{number, unit, style}` | CSS: 2.1875rem | Size |
-| `design.icon.color` | string (color) |  | Color |
-| `design.icon.hover_color` | string (color) |  | Hover Color |
+| `design.icon.color` | string (color) | CSS: var(--black, #000) | Color |
+| `design.icon.hover_color` | string (color) | CSS: var(--primary, crimson) | Hover Color |
 | `design.pill.pill` | boolean | `false` | Pill Shape. Puts the icon on a pill or circle background. |
 | `design.pill.border_width` | `{number, unit, style}` | CSS: 1px | Border Width. Only when design.pill.pill is set. |
-| `design.pill.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None |  | Border Style. Empty: solid. Only when design.pill.pill is set. |
+| `design.pill.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None | CSS: solid | Border Style. Empty: solid. Only when design.pill.pill is set. |
 | `design.pill.border_color` | string (color) |  | Border Color. Only when design.pill.pill is set. |
-| `design.pill.bg` | string (color) |  | Background. Only when design.pill.pill is set. |
+| `design.pill.bg` | string (color) | CSS: rgb(236 236 236) | Background. Only when design.pill.pill is set. |
 | `design.pill.padding_inline` | `{number, unit, style}` | CSS: 0.75rem | Inline Padding. Left and right. Only when design.pill.pill is set. |
 | `design.pill.padding_block` | `{number, unit, style}` |  | Block Padding. Top and bottom. Only when design.pill.pill is set. |
 | `design.pill.radius` | `{number, unit, style}` | CSS: 50vw | Radius. Only when design.pill.pill is set. |
-| `design.pill.aspect_ratio` | string | CSS: 1 (square) or 2 (wide) | Aspect Ratio. Only when design.pill.pill is set. |
+| `design.pill.aspect_ratio` | string | CSS: initial | Aspect Ratio. Only when design.pill.pill is set. |
 | `design.pill.icon_size` | `{number, unit, style}` | CSS: 16px | Icon Size. Size of the icon inside the pill. Only when design.pill.pill is set. |
 | `design.label.font_size` | `{number, unit, style}` | CSS: 1rem | Font Size. Only when content.label.enable is set. |
-| `design.label.color` | string (color) |  | Color. Only when content.label.enable is set. |
+| `design.label.color` | string (color) | CSS: #000 | Color. Only when content.label.enable is set. |
 | `design.label.gap` | `{number, unit, style}` | CSS: 0.5rem | Gap. Space between the icon and the label. Only when content.label.enable is set. |
 
 ## DWC Tabbed Nav
@@ -498,37 +498,37 @@ Goes: anywhere.
 | `content.mobile.custom_back_text` | string | `"Back"` | Custom Back Text. Only when content.mobile.back_text_mode equals "custom". |
 | `design.layout.tab_list_align` | `"top"` Top, `"center"` Center, `"bottom"` Bottom | `"top"` | Tab List Align. Where the tabs sit in the tab list. |
 | `design.layout.fit_content` | `"false"` Off, `"true"` First level, `"true-all"` All levels | `"false"` | Fit Content. The tab list is only as tall as its tabs. All levels: tabbed navs inside tabs too. |
-| `design.layout.tab_list_width` | `{number, unit, style}` | CSS: 250px | Tab List Width |
+| `design.layout.tab_list_width` | `{number, unit, style}` | CSS: 15.625rem | Tab List Width |
 | `design.layout.content_reveal` | `"none"` None, `"fade-in"` Fade in, `"wipe"` Wipe | `"none"` | Content Reveal. How a tab's content appears. |
-| `design.tab_list.bg` | string (color) |  | Background |
+| `design.tab_list.bg` | string (color) | CSS: rgb(0 0 0 / 4%) | Background |
 | `design.tab_list.inline_padding` | `{number, unit, style}` | CSS: 0px | Inline Padding |
-| `design.tab_list.block_padding` | `{number, unit, style}` | CSS: 28px | Block Padding |
-| `design.tabs.color` | string (color) |  | Color |
-| `design.tabs.font_size` | `{number, unit, style}` | CSS: 14px | Font Size |
+| `design.tab_list.block_padding` | `{number, unit, style}` | CSS: 1.75rem | Block Padding |
+| `design.tabs.color` | string (color) | CSS: var(--black, #000) | Color |
+| `design.tabs.font_size` | `{number, unit, style}` | CSS: 0.875rem | Font Size |
 | `design.tabs.font_weight` | string | CSS: 500 | Font Weight |
-| `design.tabs.inline_padding` | `{number, unit, style}` | CSS: 12px | Inline Padding |
-| `design.tabs.block_padding` | `{number, unit, style}` | CSS: 12px | Block Padding |
+| `design.tabs.inline_padding` | `{number, unit, style}` | CSS: var(--menu-item-inline-padding, 0.75rem) (DWC Nav > Menu Items > Inline Padding) | Inline Padding |
+| `design.tabs.block_padding` | `{number, unit, style}` | CSS: 0.75rem | Block Padding |
 | `design.tabs.radius` | `{number, unit, style}` | CSS: 0px | Radius |
-| `design.tabs.active_color` | string (color) |  | Active Color. The open tab, and a tab you hover. |
-| `design.tabs.active_bg` | string (color) |  | Active Background. Also the content background and the Bleed color, unless you set those. |
-| `design.arrow_icon.arrow_color` | string (color) |  | Arrow Color |
-| `design.arrow_icon.arrow_size` | `{number, unit, style}` | CSS: 16px | Arrow Size |
-| `design.arrow_icon.icon_size` | `{number, unit, style}` | CSS: 24px | Icon Size. The icon before a tab's name (DWC Tab > Label Icon). |
-| `design.arrow_icon.icon_gap` | `{number, unit, style}` | CSS: 12px | Icon Gap |
-| `design.arrow_icon.icon_color` | string (color) |  | Icon Color. SVG icons that use the text color. Empty = the tab's text color. |
-| `design.content.bg` | string (color) |  | Background |
-| `design.content.padding` | `{number, unit, style}` | CSS: 28px | Padding |
-| `design.content.height` | `{number, unit, style}` | CSS: 450px | Height. Height of the tab area until the tabs have loaded. After that it fits the open tab. |
+| `design.tabs.active_color` | string (color) | CSS: var(--black, #000) | Active Color. The open tab, and a tab you hover. |
+| `design.tabs.active_bg` | string (color) | CSS: var(--white, #fff) | Active Background. Also the content background and the Bleed color, unless you set those. |
+| `design.arrow_icon.arrow_color` | string (color) | CSS: gray | Arrow Color |
+| `design.arrow_icon.arrow_size` | `{number, unit, style}` | CSS: 1rem | Arrow Size |
+| `design.arrow_icon.icon_size` | `{number, unit, style}` | CSS: 1.5rem | Icon Size. The icon before a tab's name (DWC Tab > Label Icon). |
+| `design.arrow_icon.icon_gap` | `{number, unit, style}` | CSS: 0.75rem | Icon Gap |
+| `design.arrow_icon.icon_color` | string (color) | CSS: currentColor | Icon Color. SVG icons that use the text color. Empty = the tab's text color. |
+| `design.content.bg` | string (color) | CSS: var(--tab-list-item-active-bg) (Tabs > Active Background) | Background |
+| `design.content.padding` | `{number, unit, style}` | CSS: 1.75rem | Padding |
+| `design.content.height` | `{number, unit, style}` | CSS: 28.125rem | Height. Height of the tab area until the tabs have loaded. After that it fits the open tab. |
 | `design.content.width` | `{number, unit, style}` | CSS: 100% | Width. Width of a tab's content. A Tabbed Hero uses 70%. |
 | `design.divider.divider` | boolean | `false` | Divider. A line between the tab list and the content. |
-| `design.divider.color` | string (color) |  | Color. Only when design.divider.divider is set. |
+| `design.divider.color` | string (color) | CSS: rgb(0 0 0 / 20%) | Color. Only when design.divider.divider is set. |
 | `design.divider.width` | `{number, unit, style}` | CSS: 1px | Width. Only when design.divider.divider is set. |
 | `design.divider.inset` | `{number, unit, style}` | CSS: 0px | Inset. Space above and below the line. Only when design.divider.divider is set. |
 | `design.bleed.bleed` | boolean | `true` | Bleed. The open tab's background runs into the content, so the two look joined. |
-| `design.bleed.bg` | string (color) |  | Background. Empty = the tabs' Active Background. Only when design.bleed.bleed is set. |
-| `design.bleed.height` | `{number, unit, style}` | CSS: 44px | Height. Match it to your tab height. Only when design.bleed.bleed is set. |
-| `design.mobile_back.color` | string (color) |  | Text Color. Empty: in the menu, the DWC Nav back button color. On a page, the tabs' Active Color. |
-| `design.mobile_back.bg` | string (color) |  | Background. Empty: in the menu, the mobile menu background. On a page, the tab content background. |
+| `design.bleed.bg` | string (color) | CSS: var(--tab-list-item-active-bg) (Tabs > Active Background) | Background. Empty = the tabs' Active Background. Only when design.bleed.bleed is set. |
+| `design.bleed.height` | `{number, unit, style}` | CSS: 2.75rem | Height. Match it to your tab height. Only when design.bleed.bleed is set. |
+| `design.mobile_back.color` | string (color) | CSS: var(--black, #000) | Text Color. Empty: in the menu, the DWC Nav back button color. On a page, the tabs' Active Color. |
+| `design.mobile_back.bg` | string (color) | CSS: var(--mobile-menu-bg) (DWC Nav > Mobile Menu > Background) | Background. Empty: in the menu, the mobile menu background. On a page, the tab content background. |
 
 ## DWC Tab List
 

@@ -57,7 +57,7 @@ The sticky, overlay, Liquid Glass and skip link settings are here. See [Sticky &
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Background** color picker | Empty |  |
+| **Background** color picker | `var(--white, #fff)` |  |
 | **Blur** size field | `10px` | Blurs the page behind the header (frosted glass). |
 | **Inline Padding** size field | `1rem` | Can be set per breakpoint. |
 | **Block Padding** size field | `0.5rem` | Can be set per breakpoint. |
@@ -67,8 +67,8 @@ The sticky, overlay, Liquid Glass and skip link settings are here. See [Sticky &
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Sticky Background** color picker | Empty | Header background once the page has scrolled. |
-| **Scroll Margin** size field | The header height | Space kept above a section when an anchor link (#about) scrolls to it, so the sticky header does not cover it. |
+| **Sticky Background** color picker | `var(--header-bg)` (Header > Background) | Header background once the page has scrolled. |
+| **Scroll Margin** size field | `var(--dwc-header-div-height)` | Space kept above a section when an anchor link (#about) scrolls to it, so the sticky header does not cover it. |
 | **Special Sticky/Overlay Styles** toggle | Off | Lets the header, menu items, logo and toggle use different colors before and after scrolling. Set them in Sticky/Overlay States. Needs Sticky Header. |
 
 ### Sticky/Overlay States
@@ -152,28 +152,28 @@ Shows when **Special Sticky/Overlay Styles** is on.
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Width** size field | `100%` |  |
-| **Background** color picker | Empty | Background before scrolling. Use a transparent color for a see-through header. |
-| **Active Background** color picker | Empty | Background while a dropdown is open or a menu item is hovered. |
+| **Background** color picker | `var(--header-bg)` (Header > Background) | Background before scrolling. Use a transparent color for a see-through header. |
+| **Active Background** color picker | `var(--header-bg)` (Header > Background) | Background while a dropdown is open or a menu item is hovered. |
 | **Radius** size field | `0px` |  |
 | **Remove Top Radius** toggle | Off | Square top corners on the menu row, for a header that touches the top of the screen. |
 | **Inset Inline** size field | `0px` | Space between the header and the left and right screen edges. |
 | **Inset Block** size field | `0px` | Space between the header and the top of the screen. |
-| **Shadow** shadow | None |  |
-| **Section Offset Padding** size field | Grows with the screen width | Top padding added to the first section when Offset Section Padding is on. |
+| **Shadow** shadow | `0px 2px 20px rgb(0 0 0 / 20%)` |  |
+| **Section Offset Padding** size field | `clamp(10.3125rem, 11.1277rem + -2.7174vw, 8.75rem)` | Top padding added to the first section when Offset Section Padding is on. |
 | **Fallback Section Padding** size field | `83px` | Used when the first section has no padding of its own. |
 
 ### Skip Link
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Background** color picker | Empty |  |
-| **Hover Background** color picker | Empty |  |
-| **Text Color** color picker | Empty |  |
-| **Hover Text Color** color picker | Empty |  |
+| **Background** color picker | `#111` |  |
+| **Hover Background** color picker | `#111` |  |
+| **Text Color** color picker | `var(--white, #fff)` |  |
+| **Hover Text Color** color picker | `var(--white, #fff)` |  |
 | **Font Size** size field | `1rem` |  |
 | **Font Weight** text field | `600` | Takes 400 to 900. |
 | **Inline Padding** size field | `1.25rem` | Left and right. |
 | **Block Padding** size field | `0.75rem` | Top and bottom. |
-| **Focus Outline** text field | `3px solid #4da3ff` |  |
-| **Shadow** shadow | None |  |
+| **Focus Outline** text field | `3px solid var(--primary, #4da3ff)` |  |
+| **Shadow** shadow | `0 4px 16px rgba(0, 0, 0, 0.25)` |  |
 <!-- settings:end -->

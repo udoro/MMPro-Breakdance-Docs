@@ -19,7 +19,7 @@ Lay out its content with **Design > Container Layout**, the same layout settings
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Background** color picker | Empty |  |
-| **Sticky Background** color picker | Empty | Row background once the page has scrolled (needs Sticky Header). |
+| **Background** color picker | `var(--white, #fff)` |  |
+| **Sticky Background** color picker | `var(--header-bg)` (Row > Background) | Row background once the page has scrolled (needs Sticky Header). |
 | **Container Width** size field | `1366px` | Maximum width of the row content. Can be set per breakpoint. |
 <!-- settings:end -->
