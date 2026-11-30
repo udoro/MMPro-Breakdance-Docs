@@ -49,7 +49,7 @@ The sticky, overlay, Liquid Glass and skip link settings are here. See [Sticky &
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Dark Background Preview** toggle | Off | Darkens the canvas so a white logo or menu is easy to see. Builder only: no effect on the live site. |
+| **Dark Background Preview** toggle | Off | Darkens the canvas so white menu items and logos are easy to see, for a transparent or overlay header. Builder only: no effect on the live site. |
 
 ## Design tab
 

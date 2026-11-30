@@ -29,7 +29,7 @@ Goes: Top level of a header template (parent id 1).
 | `content.liquid_glass.shadow` | `{shadows: [...], style}` |  | Shadow. Default: a soft inner glow and a soft drop shadow. Only when content.liquid_glass.enable is set. |
 | `content.accessibility.skip_link` | boolean | `true` | Skip Link. A hidden "Skip to content" link that keyboard users reach first. |
 | `content.accessibility.skip_links` | array of `{target, label}` |  | Skip Links. Where each skip link jumps to. Empty list = the main content is found automatically. Only when content.accessibility.skip_link is set. |
-| `content.builder.dark_background` | boolean | `false` | Dark Background Preview. Darkens the canvas so a white logo or menu is easy to see. Builder only: no effect on the live site. |
+| `content.builder.dark_background` | boolean | `false` | Dark Background Preview. Darkens the canvas so white menu items and logos are easy to see, for a transparent or overlay header. Builder only: no effect on the live site. |
 | `design.header.bg` | string (color) | CSS: var(--white, #fff) | Background |
 | `design.header.blur` | `{number, unit, style}` | CSS: 10px | Blur. Blurs the page behind the header (frosted glass). |
 | `design.header.inline_padding` | `{number, unit, style}` | CSS: 1rem | Inline Padding. Per breakpoint: an object keyed by breakpoint id. |
@@ -501,7 +501,8 @@ Goes: anywhere.
 | `design.layout.tab_list_width` | `{number, unit, style}` | CSS: 15.625rem | Tab List Width |
 | `design.layout.content_reveal` | `"none"` None, `"fade-in"` Fade in, `"wipe"` Wipe | `"none"` | Content Reveal. How a tab's content appears. |
 | `design.tab_list.bg` | string (color) | CSS: rgb(0 0 0 / 4%) | Background |
-| `design.tab_list.inline_padding` | `{number, unit, style}` | CSS: 0px | Inline Padding |
+| `design.tab_list.inline_padding` | `{number, unit, style}` | CSS: 0px | Inline Padding. Space left and right of the tab list on desktop. |
+| `design.tab_list.mobile_inline_padding` | `{number, unit, style}` | CSS: 0px | Mobile Inline Padding. Space left and right of the tab list in the mobile layout. |
 | `design.tab_list.block_padding` | `{number, unit, style}` | CSS: 1.75rem | Block Padding |
 | `design.tabs.color` | string (color) | CSS: var(--black, #000) | Color |
 | `design.tabs.font_size` | `{number, unit, style}` | CSS: 0.875rem | Font Size |
@@ -517,7 +518,8 @@ Goes: anywhere.
 | `design.arrow_icon.icon_gap` | `{number, unit, style}` | CSS: 0.75rem | Icon Gap |
 | `design.arrow_icon.icon_color` | string (color) | CSS: currentColor | Icon Color. SVG icons that use the text color. Empty = the tab's text color. |
 | `design.content.bg` | string (color) | CSS: var(--tab-list-item-active-bg) (Tabs > Active Background) | Background |
-| `design.content.padding` | `{number, unit, style}` | CSS: 1.75rem | Padding |
+| `design.content.padding` | `{number, unit, style}` | CSS: 1.75rem | Padding. Space around a tab's content on desktop. |
+| `design.content.mobile_padding` | `{number, unit, style}` | CSS: var(--tab-list-item-inline-padding) (Tabs > Inline Padding) | Mobile Padding. Space around a tab's content in the mobile layout. |
 | `design.content.height` | `{number, unit, style}` | CSS: 28.125rem | Height. Height of the tab area until the tabs have loaded. After that it fits the open tab. |
 | `design.content.width` | `{number, unit, style}` | CSS: 100% | Width. Width of a tab's content. A Tabbed Hero uses 70%. |
 | `design.divider.divider` | boolean | `false` | Divider. A line between the tab list and the content. |
