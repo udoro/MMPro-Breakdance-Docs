@@ -17,6 +17,7 @@ Goes: Top level of a header template (parent id 1).
 | `content.sticky.scroll_distance` | string | `"200px"` | Scroll Visibility Distance. How far the page scrolls before rows hide or show. Only when content.sticky.sticky_header is set. |
 | `content.overlay.overlay_header` | boolean | `false` | Overlay Header. The header floats over the first section, for example for a transparent header over a hero. |
 | `content.overlay.overlay_mobile` | boolean | `false` | Overlay Header Mobile. The same on mobile. |
+| `content.overlay.see_through_mobile` | boolean | `true` | See-Through on Mobile. The menu row keeps its overlay background, blur or Liquid Glass on mobile. Off: it turns solid (Header Background) when the menu slides in from the top. Only when content.overlay.overlay_mobile is set. |
 | `content.overlay.offset_section_padding` | boolean | `false` | Offset Section Padding. Adds top padding to the first section so the floating header does not cover its content. To skip a section, add the attribute data-no-padding to it. |
 | `content.liquid_glass.enable` | boolean | `false` | Enable. A glass look that bends and refracts the page behind the header. Replaces the header Blur. |
 | `content.liquid_glass.distortion` | number | `50` | Distortion. Higher = stronger bending, like thicker glass. Only when content.liquid_glass.enable is set. |
@@ -38,35 +39,35 @@ Goes: Top level of a header template (parent id 1).
 | `design.sticky.bg` | string (color) | CSS: var(--header-bg) (Header > Background) | Sticky Background. Header background once the page has scrolled. |
 | `design.sticky.scroll_margin` | `{number, unit, style}` | CSS: var(--dwc-header-div-height) | Scroll Margin. Space kept above a section when an anchor link (#about) scrolls to it, so the sticky header does not cover it. |
 | `design.sticky.special_styles` | boolean | `false` | Special Sticky/Overlay Styles. Lets the header, menu items, logo and toggle use different colors before and after scrolling. Set them in Sticky/Overlay States. Needs Sticky Header. |
-| `design.states.before.bg` | string (color) |  | Header Background. The whole header, every row. Only when design.sticky.special_styles is set. |
+| `design.states.before.bg` | string (color) |  | Header Background. Every header row. Only when design.sticky.special_styles is set. |
 | `design.states.before.text` | string (color) |  | Text Color. Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. Only when design.sticky.special_styles is set. |
 | `design.states.before.item` | string (color) |  | Menu Item Color. Top-level menu items. Items inside dropdowns and CTA buttons keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.before.item_hover` | string (color) |  | Menu Item Hover Color. Only when design.sticky.special_styles is set. |
 | `design.states.before.svg` | string (color) |  | SVG Color. SVG icons in the header rows, top-level menu items and Icon menu items, and SVG logos. Icons inside dropdown panels keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.before.logo` | string (color) |  | Logo Color. Text and SVG logos. Overrides SVG Color for the logo. Image logos keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.before.toggle` | string (color) |  | Toggle Color. The mobile menu toggle and its label. Only when design.sticky.special_styles is set. |
-| `design.states.before_open.bg` | string (color) |  | Header Background. The whole header, every row. Only when design.sticky.special_styles is set. |
+| `design.states.before_open.bg` | string (color) |  | Header Background. Every header row. Only when design.sticky.special_styles is set. |
 | `design.states.before_open.text` | string (color) |  | Text Color. Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. Only when design.sticky.special_styles is set. |
 | `design.states.before_open.item` | string (color) |  | Menu Item Color. Top-level menu items. Items inside dropdowns and CTA buttons keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.before_open.item_hover` | string (color) |  | Menu Item Hover Color. Only when design.sticky.special_styles is set. |
 | `design.states.before_open.svg` | string (color) |  | SVG Color. SVG icons in the header rows, top-level menu items and Icon menu items, and SVG logos. Icons inside dropdown panels keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.before_open.logo` | string (color) |  | Logo Color. Text and SVG logos. Overrides SVG Color for the logo. Image logos keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.before_open.toggle` | string (color) |  | Toggle Color. The mobile menu toggle and its label. Only when design.sticky.special_styles is set. |
-| `design.states.after.bg` | string (color) |  | Header Background. The whole header, every row. Only when design.sticky.special_styles is set. |
+| `design.states.after.bg` | string (color) |  | Header Background. Every header row. Only when design.sticky.special_styles is set. |
 | `design.states.after.text` | string (color) |  | Text Color. Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. Only when design.sticky.special_styles is set. |
 | `design.states.after.item` | string (color) |  | Menu Item Color. Top-level menu items. Items inside dropdowns and CTA buttons keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.after.item_hover` | string (color) |  | Menu Item Hover Color. Only when design.sticky.special_styles is set. |
 | `design.states.after.svg` | string (color) |  | SVG Color. SVG icons in the header rows, top-level menu items and Icon menu items, and SVG logos. Icons inside dropdown panels keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.after.logo` | string (color) |  | Logo Color. Text and SVG logos. Overrides SVG Color for the logo. Image logos keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.after.toggle` | string (color) |  | Toggle Color. The mobile menu toggle and its label. Only when design.sticky.special_styles is set. |
-| `design.states.after_open.bg` | string (color) |  | Header Background. The whole header, every row. Only when design.sticky.special_styles is set. |
+| `design.states.after_open.bg` | string (color) |  | Header Background. Every header row. Only when design.sticky.special_styles is set. |
 | `design.states.after_open.text` | string (color) |  | Text Color. Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. Only when design.sticky.special_styles is set. |
 | `design.states.after_open.item` | string (color) |  | Menu Item Color. Top-level menu items. Items inside dropdowns and CTA buttons keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.after_open.item_hover` | string (color) |  | Menu Item Hover Color. Only when design.sticky.special_styles is set. |
 | `design.states.after_open.svg` | string (color) |  | SVG Color. SVG icons in the header rows, top-level menu items and Icon menu items, and SVG logos. Icons inside dropdown panels keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.after_open.logo` | string (color) |  | Logo Color. Text and SVG logos. Overrides SVG Color for the logo. Image logos keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.after_open.toggle` | string (color) |  | Toggle Color. The mobile menu toggle and its label. Only when design.sticky.special_styles is set. |
-| `design.states.mobile_open.bg` | string (color) |  | Header Background. The whole header, every row. Only when design.sticky.special_styles is set. |
+| `design.states.mobile_open.bg` | string (color) |  | Header Background. Every header row. Only when design.sticky.special_styles is set. |
 | `design.states.mobile_open.text` | string (color) |  | Text Color. Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. Only when design.sticky.special_styles is set. |
 | `design.states.mobile_open.svg` | string (color) |  | SVG Color. SVG icons in the header rows, top-level menu items and Icon menu items, and SVG logos. Icons inside dropdown panels keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.mobile_open.logo` | string (color) |  | Logo Color. Text and SVG logos. Overrides SVG Color for the logo. Image logos keep their colors. Only when design.sticky.special_styles is set. |
@@ -76,6 +77,8 @@ Goes: Top level of a header template (parent id 1).
 | `design.overlay.active_bg` | string (color) | CSS: var(--header-bg) (Header > Background) | Active Background. Background while a dropdown is open or a menu item is hovered. |
 | `design.overlay.radius` | `{number, unit, style}` | CSS: 0px | Radius |
 | `design.overlay.remove_top_radius` | boolean | `false` | Remove Top Radius. Square top corners on the menu row, for a header that touches the top of the screen. |
+| `design.overlay.all_rows` | boolean | `false` | All Rows. Every header row gets the overlay look (width, radius, background, shadow, blur or Liquid Glass), not only the menu row. Remove Top Radius then applies to the first row. |
+| `design.overlay.row_gap` | `{number, unit, style}` | CSS: 0px | Space Between Rows. 0 = the rows join into one card: rounded outer corners and one shadow around them. More = each row is its own card. Only when design.overlay.all_rows is set. |
 | `design.overlay.inset_inline` | `{number, unit, style}` | CSS: 0px | Inset Inline. Space between the header and the left and right screen edges. |
 | `design.overlay.inset_block` | `{number, unit, style}` | CSS: 0px | Inset Block. Space between the header and the top of the screen. |
 | `design.overlay.shadow` | `{shadows: [...], style}` | CSS: 0px 2px 20px rgb(0 0 0 / 20%) | Shadow |
@@ -166,7 +169,7 @@ Goes: inside DWCMenuRow (any depth).
 | `content.offcanvas.flyout_hover` | boolean | `false` | Flyout On Hover. On desktop, flyout submenus open on hover instead of click. Only when content.offcanvas.offcanvas is set. |
 | `content.cta.last_item_button` | `"false"` None, `"true"` Last Button, `"true-2"` Last 2 Buttons, `"true-3"` Last 3 Buttons | `"false"` | Last Item Is Button. Turns the last 1, 2 or 3 DWC Menu Items into buttons. Style them in Design > CTA Buttons. |
 | `content.cta.non_button_alignment` | `"Default"` With Buttons, `"left"` Left, `"center"` Center | `"Default"` | Non-Button Items Alignment. Where the other menu items sit when the buttons are at the end. Only when content.cta.last_item_button not equals "false". |
-| `content.dropdown_behaviour.parent_relative` | boolean | `false` | Parent-Relative Nested Dropdown. Nested dropdowns open next to their parent item instead of lining up with the whole menu. |
+| `content.dropdown_behaviour.parent_relative` | boolean | `false` | Parent-Relative Nested Dropdown. Nested dropdowns open next to their parent item instead of lining up with the whole menu. Off while Stripe Style or Adaptive Height is on. |
 | `content.dropdown_behaviour.vertical_mode` | `"menu-row"` Menu Row, `"last-visible-row"` Last Visible Row, `"custom"` Custom Element | `"menu-row"` | Dropdown Vertical Alignment. Where dropdowns open. Menu Row: below the DWC Menu Row. Last Visible Row: below the lowest header row on screen, following rows that hide on scroll. Custom Element: below the element you name. |
 | `content.dropdown_behaviour.vertical_alignment` | string |  | Selector. The element dropdowns open below. Only when content.dropdown_behaviour.vertical_mode equals "custom" or content.dropdown_behaviour.vertical_mode is not set. |
 | `content.animation.stripe` | boolean | `false` | Stripe Style. Moving between mega menus, one panel slides and resizes to the next instead of closing and opening. Live site only: off in the builder. Only when content.animation.adaptive_height is not set. |

@@ -119,6 +119,34 @@ Then fill each tab with `html-to-page`, `parent_id` = the DWC Tab.
 
 Tabbed Hero on a page: insert the DWC Tabbed Nav into the page, set `content.tabbed_hero.enable` true, insert a DWC Tab List with DWC Tabs, and a DWC Tab Hero (parent = the DWC Tabbed Nav) holding the hero content.
 
+## Overlay header
+
+A header that floats over the first section, for example over a hero. DWC Header properties:
+
+- `content.overlay.overlay_header` true. `content.overlay.overlay_mobile` true for phones too.
+- `design.overlay.bg`: the background before scrolling, `"transparent"` or an rgba color. `design.overlay.active_bg`: the background while a dropdown is open or an item is hovered.
+- Light text over a dark hero: `content.sticky.sticky_header` true, `design.sticky.special_styles` true, then the colors in `design.states.before` (before scrolling) and `design.states.after` (after).
+- `content.builder.dark_background` true, so white items show in the builder.
+
+Floating card: `design.overlay.width` (for example 1400px), `design.overlay.radius`, `design.overlay.inset_inline` and `design.overlay.inset_block` (space to the screen sides and top).
+
+Header rows (DWC Header Rows next to the DWC Menu Row):
+- Only the DWC Menu Row takes the overlay width, radius, shadow and Liquid Glass border. The other rows stay full width.
+- `design.overlay.all_rows` true gives every row the overlay look.
+- `design.overlay.row_gap` left out: the rows join into one card, with only its outer corners rounded and one shadow around it. A size above 0: each row is its own card.
+
+Mobile:
+- `content.overlay.see_through_mobile` is true by default: the menu row stays see-through on phones. Set it to false only when the user wants the row solid while the menu slides in from the top (DWC Nav `content.mobile.slide_in` `"top"`).
+- The radius on phones is at most 2rem.
+
+First section padding (`content.overlay.offset_section_padding` true):
+- The first section's top padding becomes `design.overlay.section_offset`: 165px when left out. It is one value for every screen size and does not follow the header height.
+- Add up the header height: `inset_block` + each row + each `row_gap`. If the header is taller than 165px, or the content needs more space, set `section_offset` to fit the tallest header.
+- A Section (`EssentialElements\Section`) keeps its own padding on top of it. A Container (`EssentialElements\Container`) loses its own top padding: put that space into `section_offset`.
+- To skip it, add the attribute `data-no-padding` to the first section.
+
+Sticky row hiding: with `design.overlay.inset_block` above 0, a row hidden by `content.sticky.scroll_down` `"hide-row-N"` still shows by the inset height. On a floating card, keep `"Default"`, or tell the user.
+
 ## Settings
 
 `update` with the path from the reference:
