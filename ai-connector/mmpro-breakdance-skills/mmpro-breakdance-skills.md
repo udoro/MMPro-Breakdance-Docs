@@ -63,5 +63,5 @@ Files:
 1. `get-post-tree`: check element types, parents and order.
 2. `preview-post`: the result is about 70 KB because DWC Nav prints its CSS inline. Search it (menu texts, links, `data-` attributes) instead of reading it whole.
    - `get-post-tree` and `get-instructions` are large too (about 65 to 75 KB for a full header). Search the output for what you need instead of reading it whole.
-   - In a browser, the header background and blur sit on each row (DWC Menu Row and DWC Header Rows), not on `#dwc-header`. At a phone width the blur is on each row's `::before`. With `all_rows` and no `row_gap`, the card's shadow is on `#dwc-header::before`.
+   - In a browser, the header background and blur sit on each row (DWC Menu Row and DWC Header Rows), not on `#dwc-header`. At a phone width the blur is on each row's `::before`. With `all_rows`, `merge_rows` and no `row_gap`, the card's shadow and Liquid Glass are on `#dwc-header::before`, and the rows have none of their own.
 3. `preview-post` shows the HTML only. It cannot show hover, open panels, Adaptive Height, the mobile menu, breakout items or sticky behaviour. If you have a browser tool, open the live page at a desktop and a phone width and check them there. Otherwise tell the user exactly what to check. Never claim they work from the tree or the HTML.

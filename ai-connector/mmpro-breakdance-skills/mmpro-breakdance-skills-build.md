@@ -130,13 +130,16 @@ A header that floats over the first section, for example over a hero. DWC Header
 
 Floating card: `design.overlay.width` (for example 1400px), `design.overlay.radius`, `design.overlay.inset_inline` and `design.overlay.inset_block` (space to the screen sides and top).
 
+Shadow: `design.overlay.shadow`. With `content.liquid_glass.enable` true, `content.liquid_glass.shadow` replaces it: set that one instead.
+
 Header rows (DWC Header Rows next to the DWC Menu Row):
 - Only the DWC Menu Row takes the overlay width, radius, shadow and Liquid Glass border. The other rows stay full width.
 - `design.overlay.all_rows` true gives every row the overlay look.
-- `design.overlay.row_gap` left out: the rows join into one card, with only its outer corners rounded and one shadow around it. A size above 0: each row is its own card.
+- `design.overlay.row_gap`: space between the rows, with or without `all_rows`.
+- `design.overlay.merge_rows` true, with `all_rows` true and no `row_gap`: the rows join into one card, with only its outer corners rounded, one shadow and one piece of Liquid Glass. Otherwise each row is its own card.
 
 Mobile:
-- `content.overlay.see_through_mobile` is true by default: the menu row stays see-through on phones. Set it to false only when the user wants the row solid while the menu slides in from the top (DWC Nav `content.mobile.slide_in` `"top"`).
+- `content.overlay.see_through_mobile` is true by default: the rows stay see-through on phones. Set it to false only when the user wants every row solid (Header Background) while the menu slides in from the top (DWC Nav `content.mobile.slide_in` `"top"`).
 - The radius on phones is at most 2rem.
 
 First section padding (`content.overlay.offset_section_padding` true):

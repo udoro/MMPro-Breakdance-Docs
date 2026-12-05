@@ -17,20 +17,21 @@ Goes: Top level of a header template (parent id 1).
 | `content.sticky.scroll_distance` | string | `"200px"` | Scroll Visibility Distance. How far the page scrolls before rows hide or show. Only when content.sticky.sticky_header is set. |
 | `content.overlay.overlay_header` | boolean | `false` | Overlay Header. The header floats over the first section, for example for a transparent header over a hero. |
 | `content.overlay.overlay_mobile` | boolean | `false` | Overlay Header Mobile. The same on mobile. |
-| `content.overlay.see_through_mobile` | boolean | `true` | See-Through on Mobile. The menu row keeps its overlay background, blur or Liquid Glass on mobile. Off: it turns solid (Header Background) when the menu slides in from the top. Only when content.overlay.overlay_mobile is set. |
+| `content.overlay.see_through_mobile` | boolean | `true` | See-Through on Mobile. The header rows keep their overlay background, blur or Liquid Glass on mobile. When off, every row turns solid (Header Background) when the menu slides in from the top. Default: On. Only when content.overlay.overlay_mobile is set. |
 | `content.overlay.offset_section_padding` | boolean | `false` | Offset Section Padding. Adds top padding to the first section so the floating header does not cover its content. To skip a section, add the attribute data-no-padding to it. |
 | `content.liquid_glass.enable` | boolean | `false` | Enable. A glass look that bends and refracts the page behind the header. Replaces the header Blur. |
 | `content.liquid_glass.distortion` | number | `50` | Distortion. Higher = stronger bending, like thicker glass. Only when content.liquid_glass.enable is set. |
 | `content.liquid_glass.surface_depth` | number | `5` | Surface Depth. Rainbow edges. Higher = more color separation. Only when content.liquid_glass.enable is set. |
 | `content.liquid_glass.shininess` | number | `7` | Shininess. Lower = sharper reflections. Higher = softer, frosted. Only when content.liquid_glass.enable is set. |
 | `content.liquid_glass.saturate` | number | `1.4` | Saturate. 0 = grey, 1 = unchanged, above 1 = more vivid. Only when content.liquid_glass.enable is set. |
-| `content.liquid_glass.border_width` | `{number, unit, style}` | CSS: 1px | Border Width. Only when content.liquid_glass.enable is set. |
+| `content.liquid_glass.border_width` | `{number, unit, style}` | Saved: `1px` | Border Width. Only when content.liquid_glass.enable is set. |
 | `content.liquid_glass.border_style` | `"solid"` Solid, `"dashed"` Dashed, `"dotted"` Dotted, `"double"` Double, `"none"` None | `"solid"` | Border Style. Only when content.liquid_glass.enable is set. |
 | `content.liquid_glass.border_color` | string (color) | CSS: rgba(255, 255, 255, 0.3) | Border Color. Only when content.liquid_glass.enable is set. |
-| `content.liquid_glass.shadow` | `{shadows: [...], style}` |  | Shadow. Default: a soft inner glow and a soft drop shadow. Only when content.liquid_glass.enable is set. |
+| `content.liquid_glass.shadow` | `{shadows: [...], style}` | Saved: `inset 0px 0px 2px 1px #ffffff14, inset 0px 0px 10px 4px #ffffff1a, 0px 6px 24px 0px #11111a0f, 0px 12px 40px 0px #11111a0d` | Shadow. Default: a soft inner glow and a soft drop shadow. Replaces the Overlay Shadow. Remove it for no shadow. Only when content.liquid_glass.enable is set. |
 | `content.accessibility.skip_link` | boolean | `true` | Skip Link. A hidden "Skip to content" link that keyboard users reach first. |
 | `content.accessibility.skip_links` | array of `{target, label}` |  | Skip Links. Where each skip link jumps to. Empty list = the main content is found automatically. Only when content.accessibility.skip_link is set. |
-| `content.builder.dark_background` | boolean | `false` | Dark Background Preview. Darkens the canvas so white menu items and logos are easy to see, for a transparent or overlay header. Builder only: no effect on the live site. |
+| `content.builder.demo_content` | boolean | `false` | Demo Content. Shows a demo page behind the header, tall enough to scroll, to preview Sticky, Overlay, Blur and Liquid Glass. Builder only: no effect on the live site. |
+| `content.builder.dark_background` | boolean | `false` | Dark Mode. Turns the demo page dark, or the canvas when Demo Content is off, so white menu items and logos are easy to see. Builder only: no effect on the live site. |
 | `design.header.bg` | string (color) | CSS: var(--white, #fff) | Background |
 | `design.header.blur` | `{number, unit, style}` | CSS: 10px | Blur. Blurs the page behind the header (frosted glass). |
 | `design.header.inline_padding` | `{number, unit, style}` | CSS: 1rem | Inline Padding. Per breakpoint: an object keyed by breakpoint id. |
@@ -72,18 +73,18 @@ Goes: Top level of a header template (parent id 1).
 | `design.states.mobile_open.svg` | string (color) |  | SVG Color. SVG icons in the header rows, top-level menu items and Icon menu items, and SVG logos. Icons inside dropdown panels keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.mobile_open.logo` | string (color) |  | Logo Color. Text and SVG logos. Overrides SVG Color for the logo. Image logos keep their colors. Only when design.sticky.special_styles is set. |
 | `design.states.mobile_open.toggle` | string (color) |  | Toggle Color. The mobile menu toggle and its label. Only when design.sticky.special_styles is set. |
+| `design.overlay.all_rows` | boolean | `false` | All Rows. Every header row gets the overlay look (width, radius, background, shadow, blur or Liquid Glass), not only the menu row. Remove Top Radius then applies to the first row. |
+| `design.overlay.row_gap` | `{number, unit, style}` | CSS: 0px | Space Between Rows. Space between the header rows. |
+| `design.overlay.merge_rows` | boolean | `false` | Merge Rows. The rows become one card: rounded outer corners, one shadow and one piece of Liquid Glass. Needs All Rows and no Space Between Rows. Only when design.overlay.all_rows is set and design.overlay.row_gap is not set, or design.overlay.all_rows is set and design.overlay.row_gap.number equals "0". |
 | `design.overlay.width` | `{number, unit, style}` | CSS: 100% | Width |
 | `design.overlay.bg` | string (color) | CSS: var(--header-bg) (Header > Background) | Background. Background before scrolling. Use a transparent color for a see-through header. |
 | `design.overlay.active_bg` | string (color) | CSS: var(--header-bg) (Header > Background) | Active Background. Background while a dropdown is open or a menu item is hovered. |
 | `design.overlay.radius` | `{number, unit, style}` | CSS: 0px | Radius |
-| `design.overlay.remove_top_radius` | boolean | `false` | Remove Top Radius. Square top corners on the menu row, for a header that touches the top of the screen. |
-| `design.overlay.all_rows` | boolean | `false` | All Rows. Every header row gets the overlay look (width, radius, background, shadow, blur or Liquid Glass), not only the menu row. Remove Top Radius then applies to the first row. |
-| `design.overlay.row_gap` | `{number, unit, style}` | CSS: 0px | Space Between Rows. 0 = the rows join into one card: rounded outer corners and one shadow around them. More = each row is its own card. Only when design.overlay.all_rows is set. |
+| `design.overlay.remove_top_radius` | boolean | `false` | Remove Top Radius. Square top corners on the menu row, or with All Rows on the top row, for a header that touches the top of the screen. |
 | `design.overlay.inset_inline` | `{number, unit, style}` | CSS: 0px | Inset Inline. Space between the header and the left and right screen edges. |
-| `design.overlay.inset_block` | `{number, unit, style}` | CSS: 0px | Inset Block. Space between the header and the top of the screen. |
-| `design.overlay.shadow` | `{shadows: [...], style}` | CSS: 0px 2px 20px rgb(0 0 0 / 20%) | Shadow |
+| `design.overlay.inset_block` | `{number, unit, style}` | CSS: 0px | Inset Block Start. Space between the header and the top of the screen. |
+| `design.overlay.shadow` | `{shadows: [...], style}` | Saved: `0px 2px 20px 0px #00000033` | Shadow. Default: a soft drop shadow. Remove it for no shadow. With Liquid Glass on, the Liquid Glass Shadow replaces it. |
 | `design.overlay.section_offset` | `{number, unit, style}` | CSS: clamp(10.3125rem, 11.1277rem + -2.7174vw, 8.75rem) | Section Offset Padding. Top padding added to the first section when Offset Section Padding is on. |
-| `design.overlay.fallback_section_padding` | `{number, unit, style}` | CSS: 83px | Fallback Section Padding. Used when the first section has no padding of its own. |
 | `design.skip_link.bg` | string (color) | CSS: #111 | Background |
 | `design.skip_link.hover_bg` | string (color) | CSS: #111 | Hover Background |
 | `design.skip_link.color` | string (color) | CSS: var(--white, #fff) | Text Color |
