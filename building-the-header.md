@@ -87,7 +87,8 @@ The menu opens on hover on your live site. In the builder, these help you edit:
 | Edit a dropdown or mega menu | Select it, or anything inside it. It opens while it's selected. |
 | Keep a panel open while you style the DWC Nav | Turn on **Content > Builder > Keep Open** on the DWC Dropdown or DWC Mega Menu. |
 | See the mobile menu | Switch the builder to a tablet or phone breakpoint, then turn on **DWC Nav > Content > Mobile Menu > Preview Mobile Menu**. |
-| Edit a light header over a dark site | Turn on **DWC Header > Content > Builder > Dark Background Preview**. |
+| Edit a light header over a dark site | Turn on **DWC Header > Content > Builder > Dark Mode**. |
+| Preview Sticky, Overlay or Liquid Glass while you edit | Turn on **DWC Header > Content > Builder > Demo Content**. It adds a page you can scroll behind the header, in the builder only. |
 
 These settings only change the builder. They do nothing on your live site.
 

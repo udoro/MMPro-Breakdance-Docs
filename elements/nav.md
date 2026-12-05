@@ -53,7 +53,7 @@ Most settings for the whole menu are here: the mobile menu, Offcanvas Mode, drop
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Parent-Relative Nested Dropdown** toggle | Off | Nested dropdowns open next to their parent item instead of lining up with the whole menu. |
+| **Parent-Relative Nested Dropdown** toggle | Off | Nested dropdowns open next to their parent item instead of lining up with the whole menu. Off while Stripe Style or Adaptive Height is on. |
 | **Dropdown Vertical Alignment** dropdown | Menu Row | Where dropdowns open. Menu Row: below the DWC Menu Row. Last Visible Row: below the lowest header row on screen, following rows that hide on scroll. Custom Element: below the element you name. Options: Menu Row, Last Visible Row, Custom Element. |
 | **Selector** text field | Empty | The element dropdowns open below. Example: `#my-row or .my-class`. Shows when **Dropdown Vertical Alignment** is **Custom Element**. |
 

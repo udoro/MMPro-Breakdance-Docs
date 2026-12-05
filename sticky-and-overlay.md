@@ -17,7 +17,7 @@ With more than one row, you can hide rows while scrolling down and bring them ba
 | Setting | Options |
 | --- | --- |
 | **Scroll Down Visibility** | **Keep All Rows**, **Hide Row 1** (or 2, 3), **Show only Row 1** (or 2, 3), **Hide All Rows** |
-| **Scroll Up Visibility** | **Show All Rows**, **Reverse**, **Show Row 1** (or 2, 3) |
+| **Scroll Up Visibility** | **Stay Hidden** (hidden rows come back at the top of the page), **Show All Rows** (they come back as soon as you scroll up), **Show Row 1** (or 2, 3) |
 | **Scroll Visibility Distance** | How far the page scrolls before rows hide or show. Default `200px`. |
 
 Rows count from the top. With a top bar above the menu row, the top bar is Row 1 and the menu row is Row 2.

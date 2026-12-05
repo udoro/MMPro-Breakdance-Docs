@@ -13,7 +13,7 @@ The sticky, overlay, Liquid Glass and skip link settings are here. See [Sticky &
 | --- | --- | --- |
 | **Sticky Header** toggle | Off | The header stays at the top of the screen while the page scrolls. |
 | **Scroll Down Visibility** dropdown | Keep All Rows | Which header rows hide while scrolling down. Rows are the DWC Header Rows, top to bottom. Options: Keep All Rows, Hide Row 1, Hide Row 2, Hide Row 3, Show only Row 1, Show only Row 2, Show only Row 3, Hide All Rows. Shows when **Sticky Header** is on. |
-| **Scroll Up Visibility** dropdown | Show All Rows | Which header rows come back while scrolling up. Options: Show All Rows, Reverse, Show Row 1, Show Row 2, Show Row 3. Shows when **Sticky Header** is on. |
+| **Scroll Up Visibility** dropdown | Stay Hidden | What hidden rows do while scrolling up. Stay Hidden: they come back only at the top of the page. Show All Rows: they come back as soon as you scroll up, anywhere on the page. Options: Stay Hidden, Show All Rows, Show Row 1, Show Row 2, Show Row 3. Shows when **Sticky Header** is on. |
 | **Scroll Visibility Distance** text field | `200px` | How far the page scrolls before rows hide or show. Example: `200px or 12rem`. Shows when **Sticky Header** is on. |
 
 ### Overlay
@@ -22,6 +22,7 @@ The sticky, overlay, Liquid Glass and skip link settings are here. See [Sticky &
 | --- | --- | --- |
 | **Overlay Header** toggle | Off | The header floats over the first section, for example for a transparent header over a hero. |
 | **Overlay Header Mobile** toggle | Off | The same on mobile. |
+| **See-Through on Mobile** toggle | On | The header rows keep their overlay background, blur or Liquid Glass on mobile. When off, every row turns solid (Header Background) when the menu slides in from the top. Default: On. Shows when **Overlay Header Mobile** is on. |
 | **Offset Section Padding** toggle | Off | Adds top padding to the first section so the floating header does not cover its content. To skip a section, add the attribute data-no-padding to it. |
 
 ### Liquid Glass
@@ -36,7 +37,7 @@ The sticky, overlay, Liquid Glass and skip link settings are here. See [Sticky &
 | **Border Width** size field | `1px` | Shows when **Liquid Glass > Enable** is on. |
 | **Border Style** dropdown | Solid | Options: Solid, Dashed, Dotted, Double, None. Shows when **Liquid Glass > Enable** is on. |
 | **Border Color** color picker | `rgba(255, 255, 255, 0.3)` | Shows when **Liquid Glass > Enable** is on. |
-| **Shadow** shadow | Soft glow and drop shadow | Default: a soft inner glow and a soft drop shadow. Shows when **Liquid Glass > Enable** is on. |
+| **Shadow** shadow | Soft glow and drop shadow | Default: a soft inner glow and a soft drop shadow. Replaces the Overlay Shadow. Remove it for no shadow. Shows when **Liquid Glass > Enable** is on. |
 
 ### Accessibility
 
@@ -49,7 +50,8 @@ The sticky, overlay, Liquid Glass and skip link settings are here. See [Sticky &
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Dark Background Preview** toggle | Off | Darkens the canvas so white menu items and logos are easy to see, for a transparent or overlay header. Builder only: no effect on the live site. |
+| **Demo Content** toggle | Off | Shows a demo page behind the header, tall enough to scroll, to preview Sticky, Overlay, Blur and Liquid Glass. Builder only: no effect on the live site. |
+| **Dark Mode** toggle | Off | Turns the demo page dark, or the canvas when Demo Content is off, so white menu items and logos are easy to see. Builder only: no effect on the live site. |
 
 ## Design tab
 
@@ -83,7 +85,7 @@ Shows when **Special Sticky/Overlay Styles** is on.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Header Background** color picker | Empty | The whole header, every row. |
+| **Header Background** color picker | Empty | Every header row. |
 | **Text Color** color picker | Empty | Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. |
 | **Menu Item Color** color picker | Empty | Top-level menu items. Items inside dropdowns and CTA buttons keep their colors. |
 | **Menu Item Hover Color** color picker | Empty |  |
@@ -97,7 +99,7 @@ Shows when **Special Sticky/Overlay Styles** is on.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Header Background** color picker | Empty | The whole header, every row. |
+| **Header Background** color picker | Empty | Every header row. |
 | **Text Color** color picker | Empty | Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. |
 | **Menu Item Color** color picker | Empty | Top-level menu items. Items inside dropdowns and CTA buttons keep their colors. |
 | **Menu Item Hover Color** color picker | Empty |  |
@@ -111,7 +113,7 @@ Shows when **Special Sticky/Overlay Styles** is on.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Header Background** color picker | Empty | The whole header, every row. |
+| **Header Background** color picker | Empty | Every header row. |
 | **Text Color** color picker | Empty | Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. |
 | **Menu Item Color** color picker | Empty | Top-level menu items. Items inside dropdowns and CTA buttons keep their colors. |
 | **Menu Item Hover Color** color picker | Empty |  |
@@ -125,7 +127,7 @@ Shows when **Special Sticky/Overlay Styles** is on.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Header Background** color picker | Empty | The whole header, every row. |
+| **Header Background** color picker | Empty | Every header row. |
 | **Text Color** color picker | Empty | Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. |
 | **Menu Item Color** color picker | Empty | Top-level menu items. Items inside dropdowns and CTA buttons keep their colors. |
 | **Menu Item Hover Color** color picker | Empty |  |
@@ -139,7 +141,7 @@ Shows when **Special Sticky/Overlay Styles** is on.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Header Background** color picker | Empty | The whole header, every row. |
+| **Header Background** color picker | Empty | Every header row. |
 | **Text Color** color picker | Empty | Text in the header rows, for example a utility bar. Menu items, logo and toggle have their own colors. |
 | **SVG Color** color picker | Empty | SVG icons in the header rows, top-level menu items and Icon menu items, and SVG logos. Icons inside dropdown panels keep their colors. |
 | **Logo Color** color picker | Empty | Text and SVG logos. Overrides SVG Color for the logo. Image logos keep their colors. |
@@ -151,16 +153,18 @@ Shows when **Special Sticky/Overlay Styles** is on.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
+| **All Rows** toggle | Off | Every header row gets the overlay look (width, radius, background, shadow, blur or Liquid Glass), not only the menu row. Remove Top Radius then applies to the first row. |
+| **Space Between Rows** size field | `0px` | Space between the header rows. |
+| **Merge Rows** toggle | Off | The rows become one card: rounded outer corners, one shadow and one piece of Liquid Glass. Needs All Rows and no Space Between Rows. Shows when **All Rows** is on and **Space Between Rows** is `0`. |
 | **Width** size field | `100%` |  |
 | **Background** color picker | `var(--header-bg)` (Header > Background) | Background before scrolling. Use a transparent color for a see-through header. |
 | **Active Background** color picker | `var(--header-bg)` (Header > Background) | Background while a dropdown is open or a menu item is hovered. |
 | **Radius** size field | `0px` |  |
-| **Remove Top Radius** toggle | Off | Square top corners on the menu row, for a header that touches the top of the screen. |
+| **Remove Top Radius** toggle | Off | Square top corners on the menu row, or with All Rows on the top row, for a header that touches the top of the screen. |
 | **Inset Inline** size field | `0px` | Space between the header and the left and right screen edges. |
-| **Inset Block** size field | `0px` | Space between the header and the top of the screen. |
-| **Shadow** shadow | `0px 2px 20px rgb(0 0 0 / 20%)` |  |
+| **Inset Block Start** size field | `0px` | Space between the header and the top of the screen. |
+| **Shadow** shadow | Soft drop shadow | Default: a soft drop shadow. Remove it for no shadow. With Liquid Glass on, the Liquid Glass Shadow replaces it. |
 | **Section Offset Padding** size field | `clamp(10.3125rem, 11.1277rem + -2.7174vw, 8.75rem)` | Top padding added to the first section when Offset Section Padding is on. |
-| **Fallback Section Padding** size field | `83px` | Used when the first section has no padding of its own. |
 
 ### Skip Link
 
