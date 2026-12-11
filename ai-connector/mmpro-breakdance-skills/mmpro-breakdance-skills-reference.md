@@ -524,7 +524,7 @@ Goes: anywhere.
 | `design.content.bg` | string (color) | CSS: var(--tab-list-item-active-bg) (Tabs > Active Background) | Background |
 | `design.content.padding` | `{number, unit, style}` | CSS: 1.75rem | Padding. Space around a tab's content on desktop. |
 | `design.content.mobile_padding` | `{number, unit, style}` | CSS: var(--tab-list-item-inline-padding) (Tabs > Inline Padding) | Mobile Padding. Space around a tab's content in the mobile layout. |
-| `design.content.height` | `{number, unit, style}` | CSS: 28.125rem | Height. Height of the tab area until the tabs have loaded. After that it fits the open tab. |
+| `design.content.height` | `{number, unit, style}` | CSS: 12.5rem | Height. Height of the tab area until the tabs have loaded. After that it fits the open tab. |
 | `design.content.width` | `{number, unit, style}` | CSS: 100% | Width. Width of a tab's content. A Tabbed Hero uses 70%. |
 | `design.divider.divider` | boolean | `false` | Divider. A line between the tab list and the content. |
 | `design.divider.color` | string (color) | CSS: rgb(0 0 0 / 20%) | Color. Only when design.divider.divider is set. |
