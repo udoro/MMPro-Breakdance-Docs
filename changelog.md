@@ -6,6 +6,6 @@ icon: clock-rotate-left
 
 ## Version 1.0.0
 
-December 6, 2026
+December 11, 2026
 
 First release.
