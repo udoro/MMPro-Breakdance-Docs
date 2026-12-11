@@ -41,6 +41,14 @@ When `H` is unknown, insert the DWC Header alone first, then the rest with its r
   "properties": {"content": {"link": {"text": "Home", "link": {"type": "url", "url": "/"}}}}}}
 ```
 
+## CTA buttons
+
+A header button (Sign up, Log in, Book a call) is the DWC Nav's last DWC Menu Item. Never add a separate button element to the DWC Menu Row.
+- DWC Nav `content.cta.last_item_button`: `"true"` (last item), `"true-2"` or `"true-3"`.
+- `content.cta.non_button_alignment` `"center"`: the other items in the middle, the buttons at the end.
+- Colours, padding, radius: DWC Nav `design.cta.cta1.*` (`cta2`, `cta3` for the others).
+- Next to the menu button on mobile: the button's DWC Menu Item `content.relocation.mode` `"breakout"`. Set `content.relocation.return_bp` `"breakpoint_phone_portrait"` to put it back in the mobile menu on phones, where the logo, the button and the menu button don't fit in one row. Space before the menu button: DWC Nav `design.mobile_cta.breakout_gap`.
+
 ## Dropdown
 
 ```json

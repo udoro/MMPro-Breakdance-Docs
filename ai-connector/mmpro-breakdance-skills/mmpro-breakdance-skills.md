@@ -17,6 +17,7 @@ Files:
 
 ## Rules
 
+- Use a DWC setting when one does the job: check `mmpro-breakdance-skills-reference.md` first. Build with other elements, classes or CSS only when no DWC setting does it.
 - Build headers, menus, mega menus, dropdowns, mobile menus and tabs with the DWC elements. Do not build them from Containers, MenuBuilder, Tabs or html-to-page markup, and do not use the Breakdance `mega-menus` skill's patterns for them.
 - Content inside a DWC Mega Menu or a DWC Tab is normal Breakdance content: build it with `html-to-page` (parent_id = the DWC Mega Menu or DWC Tab), or with `edit-post` inserts.
 - `edit-post` does not enforce the nesting rules below. Check every parent before an insert, and check the tree with `get-post-tree` after each batch.
