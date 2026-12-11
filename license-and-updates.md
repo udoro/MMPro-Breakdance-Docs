@@ -10,7 +10,7 @@ You'll find your key in your Gumroad receipt email and on your download page. Lo
 
 ### Activate it
 
-1. Go to **Settings > Mega Menu Pro**.
+1. Go to **Breakdance > Mega Menu Pro**.
 2. Paste the key into the **License key** field and click **Activate**.
 
 The **Status** line then says **Active**. You can use the same key on as many sites as you like.
@@ -22,7 +22,7 @@ The **Status** line then says **Active**. You can use the same key on as many si
 
 ### Move a site or remove the key
 
-Click **Remove key** in **Settings > Mega Menu Pro**. The site is then locked in the builder until you activate a key again.
+Click **Remove key** in **Breakdance > Mega Menu Pro**. The site is then locked in the builder until you activate a key again.
 
 ***
 

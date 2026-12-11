@@ -6,7 +6,7 @@ icon: wrench
 
 ## The DWC elements aren't in the Add panel
 
-Your license key isn't active on this site. Go to **Settings > Mega Menu Pro** and check the **Status** line. See [License & Updates](license-and-updates.md).
+Your license key isn't active on this site. Go to **Breakdance > Mega Menu Pro** and check the **Status** line. See [License & Updates](license-and-updates.md).
 
 Your live site isn't affected. The menu keeps working for visitors.
 
@@ -14,7 +14,7 @@ Your live site isn't affected. The menu keeps working for visitors.
 
 ## A DWC element shows a notice instead of its settings
 
-Same cause: activate your license key in **Settings > Mega Menu Pro**, then reload the builder.
+Same cause: activate your license key in **Breakdance > Mega Menu Pro**, then reload the builder.
 
 ***
 
