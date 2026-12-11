@@ -8,7 +8,7 @@ icon: book-open
 
 Every option is a setting in the Breakdance panel. You don't need attributes, code blocks or custom CSS.
 
-This documentation covers version **0.5.1**.
+This documentation covers version **1.0.0**.
 
 ***
 
@@ -22,6 +22,7 @@ This documentation covers version **0.5.1**.
 * **Sticky and overlay headers.** The header stays at the top, hides rows on scroll, or sits over your first section.
 * **Header rows.** Add a row above or below the menu, for example for a phone number or a second menu.
 * **Open in Menu.** Any link on your site can open a menu in the header.
+* **Design Library.** Free mega menus, Tabbed Navs, Tabbed Heroes and full headers, ready to add from the builder. See [Design Library](design-library.md).
 * **Keyboard and screen readers.** Tab, Enter and Escape work, menus have labels, and there's a skip link.
 
 ***

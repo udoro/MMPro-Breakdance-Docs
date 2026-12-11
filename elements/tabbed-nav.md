@@ -88,7 +88,7 @@ See [Tabbed Navigation](../tabbed-navigation.md).
 | **Background** color picker | `var(--tab-list-item-active-bg)` (Tabs > Active Background) |  |
 | **Padding** size field | `1.75rem` | Space around a tab's content on desktop. |
 | **Mobile Padding** size field | `var(--tab-list-item-inline-padding)` (Tabs > Inline Padding) | Space around a tab's content in the mobile layout. |
-| **Height** size field | `28.125rem` | Height of the tab area until the tabs have loaded. After that it fits the open tab. |
+| **Height** size field | `12.5rem` | Height of the tab area until the tabs have loaded. After that it fits the open tab. |
 | **Width** size field | `100%` | Width of a tab's content. A Tabbed Hero uses 70%. |
 
 ### Divider
