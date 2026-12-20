@@ -12,7 +12,7 @@ Element types are written as in JSON (`"DWCMegaMenuPro\\DWCNav"`).
 
 - Existing header: `search-posts` with `post_type: "breakdance_header"`. Ask the user which one if there is more than one, then `get-post-tree`.
 - New header: `create-template` with `post_type: "breakdance_header"`, `template_type: "everywhere"`, and `disabled: true` until the user says to switch it on.
-- Header for one page only (for example a test page): `template_type: "page"`, `rule_groups: [[{"ruleSlug": "post-dropdown-page", "operand": "is", "value": ["<page id>"]}]]`.
+- Header for one page only (for example a test page): `template_type: "page"`, `disabled: false`, `rule_groups: [[{"ruleSlug": "post-dropdown-page", "operand": "is", "value": ["<page id>"]}]]`.
 
 ## Build a header
 
@@ -57,6 +57,17 @@ A header button (Sign up, Log in, Book a call) is the DWC Nav's last DWC Menu It
 ```
 
 Then insert DWC Menu Items (and DWC Dropdowns for a deeper level) with `parent_id` = the dropdown.
+
+## WordPress menu
+
+Use it when the site already has a menu under Appearance > Menus, or the user asks for one, instead of one DWC Menu Item per link.
+- List the menus: `get-dropdown-options` with `DWCMegaMenuPro\DWCNav` and path `content.wp_menu.menu`. Write the option's `value` (the menu slug).
+- No menu for the job, or the user asks for a new one: `dwc-mega-menu-pro-create-menu` with `name` and `items` (a flat list in menu order; `parent` is the index of an earlier item; each item takes `url`, `"#"` for a parent without its own page, or `page_id`; `new_tab` opens it in a new tab). Write the returned `menu` to `content.wp_menu.menu`. It only creates menus: changes to an existing menu are made in Appearance > Menus, so tell the user to make them there.
+- DWC Nav: `content.wp_menu.enable: true` and `content.wp_menu.menu`: the slug. Items with sub-items become dropdowns, at any depth.
+- `content.wp_menu.enable: false` takes the menu out and keeps the slug.
+- `content.wp_menu.position`: `"before"` (default) or `"after"` the Nav's own children. Keep `"before"` when the Nav has a CTA DWC Menu Item, so Last Item Is Button still picks it.
+- One dropdown from a WordPress menu: the same properties on a DWC Dropdown.
+- WordPress items are not elements: edit-post can't change them; their text, links and order come from Appearance > Menus. Mega menus, badges, Relocation, Visibility and Menu ID need DWC elements: add them as children of the same Nav.
 
 ## Mega menu
 

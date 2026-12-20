@@ -148,6 +148,9 @@ Goes: inside DWCMenuRow (any depth).
 
 | Path | Value | Default | Notes |
 | --- | --- | --- | --- |
+| `content.wp_menu.enable` | boolean | `false` | Use WordPress Menu. Adds the items of a WordPress menu (Appearance > Menus) to this menu, next to the elements added here. |
+| `content.wp_menu.menu` | WordPress menu slug string |  | Menu. A menu from Appearance > Menus. Sub-menus become dropdowns, at any depth. Only when content.wp_menu.enable is set. |
+| `content.wp_menu.position` | `"before"` Before, `"after"` After | `"before"` | Position. Where the WordPress menu items go: before or after the elements added here. Only when content.wp_menu.enable is set and content.wp_menu.menu is set. |
 | `content.mobile.preview_mobile` | boolean | `false` | Preview Mobile Menu. Shows the mobile menu open at mobile breakpoints in the builder. Builder only: no effect on the live site. |
 | `content.mobile.breakpoint` | breakpoint id string | `"breakpoint_tablet_landscape"` | Mobile Menu From. At this breakpoint and below, the menu becomes the mobile menu. |
 | `content.mobile.slide_in` | `"right"` Right, `"left"` Left, `"top"` Top, `"bottom"` Bottom, `"right top"` Right Top, `"right bottom"` Right Bottom, `"expand down"` Expand Down (from Header) | `"right"` | Slide In Direction |
@@ -368,6 +371,9 @@ Goes: direct child of DWCNav or DWCDropdown.
 | `content.general.url` | `{type: "url", url}` |  | URL. Only when content.general.link_parent is set. |
 | `content.general.trigger` | `"both"` Hover or Click, `"hover"` Hover, `"click"` Click | `"both"` | Open On |
 | `content.general.visibility` | `"Default"` Always, `"hide-on-desktop"` Mobile only, `"hide-on-mobile"` Desktop only | `"Default"` | Visibility |
+| `content.wp_menu.enable` | boolean | `false` | Use WordPress Menu. Adds the items of a WordPress menu (Appearance > Menus) to this dropdown, next to the elements added here. |
+| `content.wp_menu.menu` | WordPress menu slug string |  | Menu. A menu from Appearance > Menus. Sub-menus become dropdowns, at any depth. Only when content.wp_menu.enable is set. |
+| `content.wp_menu.position` | `"before"` Before, `"after"` After | `"before"` | Position. Where the WordPress menu items go: before or after the elements added here. Only when content.wp_menu.enable is set and content.wp_menu.menu is set. |
 | `content.panel.width` | `{number, unit, style}` | CSS: 200px | Width |
 | `content.panel.alignment` | `"left"` Left, `"center"` Center, `"right"` Right | `"left"` | Content Alignment. Lines the panel up with the left edge, centre or right edge of its menu item. |
 | `content.panel.bg` | string (color) | CSS: var(--white, #fff) | Background |

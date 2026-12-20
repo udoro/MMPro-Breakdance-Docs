@@ -7,6 +7,14 @@ Most settings for the whole menu are here: the mobile menu, Offcanvas Mode, drop
 <!-- settings:start -->
 ## Content tab
 
+### WordPress Menu
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Use WordPress Menu** toggle | Off | Adds the items of a WordPress menu (Appearance > Menus) to this menu, next to the elements added here. |
+| **Menu** dropdown | Empty | A menu from Appearance > Menus. Sub-menus become dropdowns, at any depth. Shows when **Use WordPress Menu** is on. |
+| **Position** buttons | Before | Where the WordPress menu items go: before or after the elements added here. Options: Before, After. Shows when **Use WordPress Menu** is on and **Menu** has a value. |
+
 ### Mobile Menu
 
 | Setting | Default | What it does |

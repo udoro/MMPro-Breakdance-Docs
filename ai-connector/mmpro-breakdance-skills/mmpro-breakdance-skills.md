@@ -6,9 +6,11 @@ description: Build and edit headers made with Mega Menu Pro + Header Builder for
 # Mega Menu Pro + Header Builder for Breakdance
 
 Files:
-- `mmpro-breakdance-skills.md`: rules (this file). Read it first.
-- `mmpro-breakdance-skills-build.md`: step-by-step recipes for every task.
-- `mmpro-breakdance-skills-reference.md`: every element's property paths, values and defaults.
+- Rules (this file). Read it first.
+- Build: step-by-step recipes for every task.
+- Reference: every element's property paths, values and defaults.
+
+On a site with Mega Menu Pro 1.1.0 or newer, get them with the `dwc-mega-menu-pro-get-skill` tool: no arguments for the rules, `part: "build"`, `part: "reference"` with `element` (for example `"DWC Nav"`). As local files they are `mmpro-breakdance-skills.md`, `mmpro-breakdance-skills-build.md` and `mmpro-breakdance-skills-reference.md`.
 
 ## Before the first build or edit call
 
@@ -17,12 +19,12 @@ Files:
 
 ## Rules
 
-- Use a DWC setting when one does the job: check `mmpro-breakdance-skills-reference.md` first. Build with other elements, classes or CSS only when no DWC setting does it.
+- Use a DWC setting when one does the job: check the reference first. Build with other elements, classes or CSS only when no DWC setting does it.
 - Build headers, menus, mega menus, dropdowns, mobile menus and tabs with the DWC elements. Do not build them from Containers, MenuBuilder, Tabs or html-to-page markup, and do not use the Breakdance `mega-menus` skill's patterns for them.
 - Content inside a DWC Mega Menu or a DWC Tab is normal Breakdance content: build it with `html-to-page` (parent_id = the DWC Mega Menu or DWC Tab), or with `edit-post` inserts.
 - `edit-post` does not enforce the nesting rules below. Check every parent before an insert, and check the tree with `get-post-tree` after each batch.
 - An `edit-post` insert creates no default children. Insert every child yourself, level by level.
-- Set properties only with paths from `mmpro-breakdance-skills-reference.md` or `get-element-schemas`. Dropdown and button values are the value strings (`"both"`), not the labels.
+- Set properties only with paths from the reference or `get-element-schemas`. Dropdown and button values are the value strings (`"both"`), not the labels.
 - Leave a property out to keep its default. Do not write defaults.
 - Space the top-level menu items with DWC Nav `design.items.inline_padding`, and keep `design.items.gap` at 0, so the items' hover areas touch. A gap leaves dead space between items: Adaptive Height and Stripe Style then close and reopen as the pointer crosses it. Use a gap only when the items need visible separation, for example items with their own background color.
 - Give a DWC element a CSS class with `meta.classes`: a list of class ids from `get-css-selectors`. Create the class first with `insert-stylesheet`, then `{"op": "update", "payload": {"element_id": ID, "properties": {"meta": {"classes": ["<class id>"]}}}}`.
@@ -63,7 +65,7 @@ Files:
 ## Verify
 
 1. `get-post-tree`: check element types, parents and order.
-2. `preview-post`: the result is about 70 KB because DWC Nav prints its CSS inline. Search it (menu texts, links, `data-` attributes) instead of reading it whole.
+2. `preview-post` with `post_id` = the header template and `context_post_id` = a page it shows on. Don't use `include_header_footer` on the page: it can render another header. The result is about 80 KB because DWC Nav prints its CSS inline. Search it (menu texts, links, `data-` attributes) instead of reading it whole.
    - `get-post-tree` and `get-instructions` are large too (about 65 to 75 KB for a full header). Search the output for what you need instead of reading it whole.
    - In a browser, the header background and blur sit on each row (DWC Menu Row and DWC Header Rows), not on `#dwc-header`. At a phone width the blur is on each row's `::before`. With `all_rows`, `merge_rows` and no `row_gap`, the card's shadow and Liquid Glass are on `#dwc-header::before`, and the rows have none of their own.
 3. `preview-post` shows the HTML only. It cannot show hover, open panels, Adaptive Height, the mobile menu, breakout items or sticky behaviour. If you have a browser tool, open the live page at a desktop and a phone width and check them there. Otherwise tell the user exactly what to check. Never claim they work from the tree or the HTML.

@@ -20,7 +20,7 @@ A chat window with no tools won't work.
 
 ## Set it up
 
-Do both steps, in order.
+Connect your agent to your site. With Mega Menu Pro 1.1.0 or newer, that's all: the skills come with the plugin.
 
 ### Step 1: Connect your agent to your Breakdance site
 
@@ -34,12 +34,13 @@ Start a new session when you're done, because agents only load MCP servers when 
 
 To check it worked, ask the agent: "List the Breakdance element slugs that start with DWCMegaMenuPro." You should see `DWCMegaMenuPro\DWCHeader`, `DWCMegaMenuPro\DWCNav` and the other DWC elements. If you don't, check that your license key is active in **Settings > Mega Menu Pro**.
 
-### Step 2: Add the skills files
+### Step 2: Nothing to download
 
-The skills files teach your agent how the DWC elements fit together and which settings they have.
+The skills teach your agent how the DWC elements fit together and which settings they have. Mega Menu Pro 1.1.0 and newer has them built in. Your agent gets them from your site, so just ask for what you want, for example "Build a nav with Mega Menu Pro".
 
-1. Make a folder on your computer for this work, for example `Mega Menu`. Open it in your agent and start a session there.
-2. Paste this into the chat and send it:
+They update with the plugin, so there's nothing to keep up to date.
+
+**On an older version, or want the skills as files?** Make a folder for this work on your computer, open it in your agent, and paste this into the chat:
 
 ```
 Use curl to download these three files into a folder called mmpro-breakdance-skills in this project. Then read mmpro-breakdance-skills/mmpro-breakdance-skills.md and follow it.
@@ -47,8 +48,6 @@ https://raw.githubusercontent.com/udoro/MMPro-Breakdance-Docs/main/ai-connector/
 https://raw.githubusercontent.com/udoro/MMPro-Breakdance-Docs/main/ai-connector/mmpro-breakdance-skills/mmpro-breakdance-skills-build.md
 https://raw.githubusercontent.com/udoro/MMPro-Breakdance-Docs/main/ai-connector/mmpro-breakdance-skills/mmpro-breakdance-skills-reference.md
 ```
-
-To update the skills later, paste the same message again.
 
 **Prefer a manual download?** [Download this repository](https://github.com/udoro/MMPro-Breakdance-Docs/archive/refs/heads/main.zip), copy the `ai-connector/mmpro-breakdance-skills` folder into your project folder, and tell your agent to read `mmpro-breakdance-skills/mmpro-breakdance-skills.md`.
 
